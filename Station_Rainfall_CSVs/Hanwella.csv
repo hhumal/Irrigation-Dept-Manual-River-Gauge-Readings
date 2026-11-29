@@ -6766,6 +6766,7 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1573206,Kelani Ganga,Hanwella,2.9,0.0,2026-11-27 17:03:48.381,6.5,7.5,9.5
 1573249,Kelani Ganga,Hanwella,2.84,0.0,2026-11-27 18:03:25.390,6.5,7.5,9.5
 1573287,Kelani Ganga,Hanwella,2.74,1.4,2026-11-27 19:05:26.657,6.5,7.5,9.5
+1573329,Kelani Ganga,Hanwella,2.74,3.7,2026-11-27 20:06:10.196,6.5,7.5,9.5
 1573366,Kelani Ganga,Hanwella,3.04,0.3,2026-11-27 21:05:55.555,6.5,7.5,9.5
 1573399,Kelani Ganga,Hanwella,3.46,0.0,2026-11-27 22:04:40.080,6.5,7.5,9.5
 1573442,Kelani Ganga,Hanwella,3.8,0.0,2026-11-27 23:05:27.160,6.5,7.5,9.5
@@ -6798,3 +6799,11 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1574530,Kelani Ganga,Hanwella,2.93,0.0,2026-11-29 04:03:00.927,6.5,7.5,9.5
 1574579,Kelani Ganga,Hanwella,2.97,0.0,2026-11-29 05:05:42.768,6.5,7.5,9.5
 1574617,Kelani Ganga,Hanwella,3.03,0.0,2026-11-29 06:06:41.599,6.5,7.5,9.5
+1574804,Kelani Ganga,Hanwella,2.85,0.0,2026-11-29 11:02:51.701,6.5,7.5,9.5
+1574849,Kelani Ganga,Hanwella,2.78,0.0,2026-11-29 12:03:11.207,6.5,7.5,9.5
+1574880,Kelani Ganga,Hanwella,2.71,0.0,2026-11-29 13:02:38.412,6.5,7.5,9.5
+1574928,Kelani Ganga,Hanwella,2.64,0.0,2026-11-29 14:03:28.506,6.5,7.5,9.5
+1574970,Kelani Ganga,Hanwella,2.58,0.0,2026-11-29 15:03:12.695,6.5,7.5,9.5
+1575005,Kelani Ganga,Hanwella,2.52,0.0,2026-11-29 16:03:19.485,6.5,7.5,9.5
+1575047,Kelani Ganga,Hanwella,2.45,0.0,2026-11-29 17:02:43.915,6.5,7.5,9.5
+1575083,Kelani Ganga,Hanwella,2.38,0.0,2026-11-29 18:02:08.462,6.5,7.5,9.5

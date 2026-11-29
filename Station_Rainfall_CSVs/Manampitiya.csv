@@ -6721,6 +6721,8 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1573207,Mahaweli Ganga,Manampitiya,1.95,0.0,2026-11-27 17:04:06.237,3.0,4.3,6.0
 1573228,Mahaweli Ganga,Manampitiya,1.9,0.0,2026-11-27 18:00:51.190,3.0,4.3,6.0
 1573268,Mahaweli Ganga,Manampitiya,1.8,0.0,2026-11-27 19:01:31.223,3.0,4.3,6.0
+1573307,Mahaweli Ganga,Manampitiya,1.74,0.0,2026-11-27 20:01:47.709,3.0,4.3,6.0
+1573346,Mahaweli Ganga,Manampitiya,1.7,0.0,2026-11-27 21:02:23.835,3.0,4.3,6.0
 1573391,Mahaweli Ganga,Manampitiya,1.65,0.0,2026-11-27 22:03:51.648,3.0,4.3,6.0
 1573416,Mahaweli Ganga,Manampitiya,1.63,0.0,2026-11-27 23:00:21.888,3.0,4.3,6.0
 1573472,Mahaweli Ganga,Manampitiya,1.6,0.0,2026-11-28 00:04:28.235,3.0,4.3,6.0
@@ -6752,3 +6754,12 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1574516,Mahaweli Ganga,Manampitiya,1.63,0.0,2026-11-29 04:00:32.938,3.0,4.3,6.0
 1574565,Mahaweli Ganga,Manampitiya,1.6,0.0,2026-11-29 05:02:45.341,3.0,4.3,6.0
 1574614,Mahaweli Ganga,Manampitiya,1.6,0.0,2026-11-29 06:05:36.052,3.0,4.3,6.0
+1574791,Mahaweli Ganga,Manampitiya,1.85,0.0,2026-11-29 11:01:26.815,3.0,4.3,6.0
+1574860,Mahaweli Ganga,Manampitiya,1.88,0.0,2026-11-29 12:07:11.508,3.0,4.3,6.0
+1574894,Mahaweli Ganga,Manampitiya,1.88,0.0,2026-11-29 13:06:08.166,3.0,4.3,6.0
+1574906,Mahaweli Ganga,Manampitiya,1.88,0.0,2026-11-29 13:37:00.447,3.0,4.3,6.0
+1574915,Mahaweli Ganga,Manampitiya,1.84,0.0,2026-11-29 14:01:52.049,3.0,4.3,6.0
+1574967,Mahaweli Ganga,Manampitiya,1.75,0.0,2026-11-29 15:02:28.868,3.0,4.3,6.0
+1575003,Mahaweli Ganga,Manampitiya,1.7,0.0,2026-11-29 16:02:54.358,3.0,4.3,6.0
+1575036,Mahaweli Ganga,Manampitiya,1.68,0.0,2026-11-29 17:01:26.690,3.0,4.3,6.0
+1575080,Mahaweli Ganga,Manampitiya,1.6,0.0,2026-11-29 18:01:28.217,3.0,4.3,6.0

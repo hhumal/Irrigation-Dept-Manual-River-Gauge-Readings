@@ -6846,6 +6846,9 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1573151,Kumbukkan Oya,Nakkala,1.19,0.0,2026-11-27 16:01:38.887,5.0,6.0,7.5
 1573191,Kumbukkan Oya,Nakkala,1.18,0.0,2026-11-27 17:01:38.425,5.0,6.0,7.5
 1573229,Kumbukkan Oya,Nakkala,1.16,0.0,2026-11-27 18:00:54.080,5.0,6.0,7.5
+1573299,Kumbukkan Oya,Nakkala,1.12,0.0,2026-11-27 19:13:06.317,5.0,6.0,7.5
+1573313,Kumbukkan Oya,Nakkala,1.13,0.0,2026-11-27 20:02:44.908,5.0,6.0,7.5
+1573357,Kumbukkan Oya,Nakkala,1.12,0.0,2026-11-27 21:03:54.483,5.0,6.0,7.5
 1573380,Kumbukkan Oya,Nakkala,1.12,0.0,2026-11-27 22:01:31.394,5.0,6.0,7.5
 1573419,Kumbukkan Oya,Nakkala,1.11,0.0,2026-11-27 23:01:20.122,5.0,6.0,7.5
 1573455,Kumbukkan Oya,Nakkala,1.11,0.0,2026-11-28 00:01:16.243,5.0,6.0,7.5
@@ -6877,3 +6880,12 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1574520,Kumbukkan Oya,Nakkala,0.97,0.0,2026-11-29 04:01:09.947,5.0,6.0,7.5
 1574576,Kumbukkan Oya,Nakkala,0.98,0.0,2026-11-29 05:03:34.273,5.0,6.0,7.5
 1574593,Kumbukkan Oya,Nakkala,0.96,0.0,2026-11-29 06:01:55.365,5.0,6.0,7.5
+1574824,Kumbukkan Oya,Nakkala,0.93,0.0,2026-11-29 11:13:39.272,5.0,6.0,7.5
+1574838,Kumbukkan Oya,Nakkala,0.92,0.0,2026-11-29 12:02:19.721,5.0,6.0,7.5
+1574869,Kumbukkan Oya,Nakkala,0.92,0.0,2026-11-29 13:00:42.339,5.0,6.0,7.5
+1574911,Kumbukkan Oya,Nakkala,0.91,0.0,2026-11-29 14:01:13.192,5.0,6.0,7.5
+1574942,Kumbukkan Oya,Nakkala,0.91,0.0,2026-11-29 14:09:53.328,5.0,6.0,7.5
+1574953,Kumbukkan Oya,Nakkala,0.91,0.0,2026-11-29 15:01:31.960,5.0,6.0,7.5
+1575002,Kumbukkan Oya,Nakkala,0.9,0.0,2026-11-29 16:02:38.185,5.0,6.0,7.5
+1575066,Kumbukkan Oya,Nakkala,0.89,0.0,2026-11-29 17:10:50.132,5.0,6.0,7.5
+1575076,Kumbukkan Oya,Nakkala,0.88,0.0,2026-11-29 18:01:04.795,5.0,6.0,7.5

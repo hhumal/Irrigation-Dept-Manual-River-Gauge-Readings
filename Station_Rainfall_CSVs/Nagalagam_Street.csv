@@ -6708,6 +6708,7 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1573217,Kelani Ganga,Nagalagam Street,2.4,0.0,2026-11-27 17:07:04.784,4.0,5.0,7.0
 1573245,Kelani Ganga,Nagalagam Street,2.1,0.0,2026-11-27 18:02:19.568,4.0,5.0,7.0
 1573290,Kelani Ganga,Nagalagam Street,1.8,0.0,2026-11-27 19:06:25.167,4.0,5.0,7.0
+1573331,Kelani Ganga,Nagalagam Street,1.3,0.0,2026-11-27 20:07:06.486,4.0,5.0,7.0
 1573369,Kelani Ganga,Nagalagam Street,1.1,0.0,2026-11-27 21:06:37.681,4.0,5.0,7.0
 1573404,Kelani Ganga,Nagalagam Street,1.1,0.0,2026-11-27 22:06:50.721,4.0,5.0,7.0
 1573451,Kelani Ganga,Nagalagam Street,1.1,0.0,2026-11-27 23:12:57.578,4.0,5.0,7.0
@@ -6740,3 +6741,11 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1574542,Kelani Ganga,Nagalagam Street,2.9,0.0,2026-11-29 04:08:30.965,4.0,5.0,7.0
 1574567,Kelani Ganga,Nagalagam Street,2.8,0.0,2026-11-29 05:02:49.975,4.0,5.0,7.0
 1574604,Kelani Ganga,Nagalagam Street,2.5,0.0,2026-11-29 06:03:27.832,4.0,5.0,7.0
+1574813,Kelani Ganga,Nagalagam Street,1.3,0.0,2026-11-29 11:04:52.732,4.0,5.0,7.0
+1574847,Kelani Ganga,Nagalagam Street,1.3,0.0,2026-11-29 12:02:55.227,4.0,5.0,7.0
+1574895,Kelani Ganga,Nagalagam Street,1.3,0.0,2026-11-29 13:06:11.920,4.0,5.0,7.0
+1574910,Kelani Ganga,Nagalagam Street,1.7,0.0,2026-11-29 14:01:05.061,4.0,5.0,7.0
+1574980,Kelani Ganga,Nagalagam Street,2.0,0.0,2026-11-29 15:07:46.600,4.0,5.0,7.0
+1575007,Kelani Ganga,Nagalagam Street,2.2,0.0,2026-11-29 16:03:26.936,4.0,5.0,7.0
+1575058,Kelani Ganga,Nagalagam Street,2.1,0.0,2026-11-29 17:05:33.987,4.0,5.0,7.0
+1575094,Kelani Ganga,Nagalagam Street,2.0,0.0,2026-11-29 18:03:03.148,4.0,5.0,7.0

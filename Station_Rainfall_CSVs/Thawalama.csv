@@ -6740,6 +6740,8 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1573180,Gin Ganga,Thawalama,2.08,0.0,2026-11-27 16:07:59.750,4.0,6.0,7.5
 1573215,Gin Ganga,Thawalama,2.06,1.6,2026-11-27 17:06:41.106,4.0,6.0,7.5
 1573251,Gin Ganga,Thawalama,2.26,1.8,2026-11-27 18:03:39.840,4.0,6.0,7.5
+1573298,Gin Ganga,Thawalama,2.34,0.0,2026-11-27 19:10:59.217,4.0,6.0,7.5
+1573309,Gin Ganga,Thawalama,2.39,0.0,2026-11-27 20:02:06.917,4.0,6.0,7.5
 1573373,Gin Ganga,Thawalama,2.43,0.0,2026-11-27 21:10:01.214,4.0,6.0,7.5
 1573395,Gin Ganga,Thawalama,2.4,2.8,2026-11-27 22:04:28.120,4.0,6.0,7.5
 1573432,Gin Ganga,Thawalama,2.35,0.0,2026-11-27 23:03:27.799,4.0,6.0,7.5
@@ -6772,3 +6774,11 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1574541,Gin Ganga,Thawalama,2.72,0.0,2026-11-29 04:07:58.295,4.0,6.0,7.5
 1574569,Gin Ganga,Thawalama,2.6,0.0,2026-11-29 05:02:52.076,4.0,6.0,7.5
 1574594,Gin Ganga,Thawalama,2.49,0.0,2026-11-29 06:01:56.298,4.0,6.0,7.5
+1574802,Gin Ganga,Thawalama,2.15,0.0,2026-11-29 11:02:48.167,4.0,6.0,7.5
+1574834,Gin Ganga,Thawalama,2.06,0.0,2026-11-29 12:02:00.067,4.0,6.0,7.5
+1574898,Gin Ganga,Thawalama,2.0,0.0,2026-11-29 13:07:02.057,4.0,6.0,7.5
+1574920,Gin Ganga,Thawalama,1.96,0.0,2026-11-29 14:02:46.869,4.0,6.0,7.5
+1574971,Gin Ganga,Thawalama,1.93,0.0,2026-11-29 15:03:19.052,4.0,6.0,7.5
+1575018,Gin Ganga,Thawalama,1.91,2.6,2026-11-29 16:05:00.013,4.0,6.0,7.5
+1575041,Gin Ganga,Thawalama,1.96,12.6,2026-11-29 17:02:01.357,4.0,6.0,7.5
+1575082,Gin Ganga,Thawalama,2.14,0.0,2026-11-29 18:01:50.835,4.0,6.0,7.5
