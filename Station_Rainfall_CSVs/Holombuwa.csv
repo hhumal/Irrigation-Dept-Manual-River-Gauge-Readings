@@ -6885,6 +6885,8 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1573890,Kelani Ganga,Holombuwa,1.46,0.0,2026-11-28 11:04:42.215,3.0,4.0,6.0
 1573891,Kelani Ganga,Holombuwa,1.36,0.0,2026-11-28 11:05:07.980,3.0,4.0,6.0
 1573939,Kelani Ganga,Holombuwa,1.32,0.0,2026-11-28 12:07:30.043,3.0,4.0,6.0
+1573976,Kelani Ganga,Holombuwa,1.3,0.0,2026-11-28 13:08:48.816,3.0,4.0,6.0
+1574006,Kelani Ganga,Holombuwa,1.26,0.0,2026-11-28 14:04:28.076,3.0,4.0,6.0
 1574038,Kelani Ganga,Holombuwa,1.21,0.0,2026-11-28 15:03:00.611,3.0,4.0,6.0
 1574093,Kelani Ganga,Holombuwa,1.18,0.0,2026-11-28 16:06:46.465,3.0,4.0,6.0
 1574131,Kelani Ganga,Holombuwa,1.16,0.0,2026-11-28 17:05:36.391,3.0,4.0,6.0
@@ -6910,3 +6912,11 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1575026,Kelani Ganga,Holombuwa,0.95,0.0,2026-11-29 16:08:19.286,3.0,4.0,6.0
 1575063,Kelani Ganga,Holombuwa,0.93,0.0,2026-11-29 17:06:52.800,3.0,4.0,6.0
 1575101,Kelani Ganga,Holombuwa,0.87,0.0,2026-11-29 18:04:45.001,3.0,4.0,6.0
+1575129,Kelani Ganga,Holombuwa,0.86,0.0,2026-11-29 19:03:53.798,3.0,4.0,6.0
+1575172,Kelani Ganga,Holombuwa,0.86,0.0,2026-11-29 20:05:06.277,3.0,4.0,6.0
+1575211,Kelani Ganga,Holombuwa,0.86,0.0,2026-11-29 21:04:43.647,3.0,4.0,6.0
+1575249,Kelani Ganga,Holombuwa,0.86,0.0,2026-11-29 22:05:19.516,3.0,4.0,6.0
+1575314,Kelani Ganga,Holombuwa,0.87,0.0,2026-11-30 00:04:11.887,3.0,4.0,6.0
+1575351,Kelani Ganga,Holombuwa,0.88,0.0,2026-11-30 01:05:53.717,3.0,4.0,6.0
+1575381,Kelani Ganga,Holombuwa,0.9,0.0,2026-11-30 02:06:17.002,3.0,4.0,6.0
+1575418,Kelani Ganga,Holombuwa,0.88,0.0,2026-11-30 03:05:16.131,3.0,4.0,6.0

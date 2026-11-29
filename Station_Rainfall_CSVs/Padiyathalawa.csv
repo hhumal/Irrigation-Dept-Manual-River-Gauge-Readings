@@ -6195,6 +6195,7 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1573824,Maduru Oya,Padiyathalawa,0.66,0.0,2026-11-28 10:01:13.407,4.0,4.5,6.0
 1573889,Maduru Oya,Padiyathalawa,0.63,0.0,2026-11-28 11:04:38.537,4.0,4.5,6.0
 1573944,Maduru Oya,Padiyathalawa,0.59,0.0,2026-11-28 12:31:04.966,4.0,4.5,6.0
+1573958,Maduru Oya,Padiyathalawa,0.58,0.0,2026-11-28 13:02:48.134,4.0,4.5,6.0
 1574023,Maduru Oya,Padiyathalawa,0.57,0.0,2026-11-28 14:15:44.730,4.0,4.5,6.0
 1574060,Maduru Oya,Padiyathalawa,0.57,0.0,2026-11-28 15:06:21.215,4.0,4.5,6.0
 1574069,Maduru Oya,Padiyathalawa,0.57,0.0,2026-11-28 16:01:49.309,4.0,4.5,6.0
@@ -6219,3 +6220,11 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1574992,Maduru Oya,Padiyathalawa,0.51,0.0,2026-11-29 16:01:06.607,4.0,4.5,6.0
 1575044,Maduru Oya,Padiyathalawa,0.51,0.0,2026-11-29 17:02:16.124,4.0,4.5,6.0
 1575104,Maduru Oya,Padiyathalawa,0.51,0.0,2026-11-29 18:05:27.828,4.0,4.5,6.0
+1575170,Maduru Oya,Padiyathalawa,0.5,0.0,2026-11-29 20:03:45.758,4.0,4.5,6.0
+1575217,Maduru Oya,Padiyathalawa,0.5,0.0,2026-11-29 21:07:27.861,4.0,4.5,6.0
+1575244,Maduru Oya,Padiyathalawa,0.48,0.0,2026-11-29 22:04:24.584,4.0,4.5,6.0
+1575271,Maduru Oya,Padiyathalawa,0.47,0.0,2026-11-29 23:02:49.691,4.0,4.5,6.0
+1575318,Maduru Oya,Padiyathalawa,0.46,0.0,2026-11-30 00:05:53.367,4.0,4.5,6.0
+1575341,Maduru Oya,Padiyathalawa,0.46,0.0,2026-11-30 01:02:42.519,4.0,4.5,6.0
+1575366,Maduru Oya,Padiyathalawa,0.46,0.0,2026-11-30 02:01:31.193,4.0,4.5,6.0
+1575403,Maduru Oya,Padiyathalawa,0.46,0.0,2026-11-30 03:01:44.949,4.0,4.5,6.0

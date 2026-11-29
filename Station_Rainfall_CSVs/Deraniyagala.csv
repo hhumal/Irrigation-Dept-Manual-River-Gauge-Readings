@@ -6776,6 +6776,8 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1573850,Kelani Ganga,Deraniyagala,0.76,0.0,2026-11-28 10:04:41.092,4.8,5.8,7.0
 1573872,Kelani Ganga,Deraniyagala,0.71,0.0,2026-11-28 11:01:51.860,4.8,5.8,7.0
 1573919,Kelani Ganga,Deraniyagala,0.68,0.0,2026-11-28 12:02:46.550,4.8,5.8,7.0
+1573952,Kelani Ganga,Deraniyagala,0.7,0.0,2026-11-28 13:01:37.057,4.8,5.8,7.0
+1574003,Kelani Ganga,Deraniyagala,0.76,12.3,2026-11-28 14:03:43.881,4.8,5.8,7.0
 1574056,Kelani Ganga,Deraniyagala,0.75,18.1,2026-11-28 15:05:34.522,4.8,5.8,7.0
 1574073,Kelani Ganga,Deraniyagala,0.73,0.0,2026-11-28 16:02:17.435,4.8,5.8,7.0
 1574121,Kelani Ganga,Deraniyagala,0.71,0.0,2026-11-28 17:03:15.590,4.8,5.8,7.0
@@ -6800,3 +6802,12 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1574996,Kelani Ganga,Deraniyagala,0.99,0.0,2026-11-29 16:01:41.745,4.8,5.8,7.0
 1575045,Kelani Ganga,Deraniyagala,0.9,0.0,2026-11-29 17:02:19.258,4.8,5.8,7.0
 1575097,Kelani Ganga,Deraniyagala,0.82,0.0,2026-11-29 18:03:24.759,4.8,5.8,7.0
+1575128,Kelani Ganga,Deraniyagala,0.75,0.0,2026-11-29 19:03:35.258,4.8,5.8,7.0
+1575174,Kelani Ganga,Deraniyagala,0.68,0.0,2026-11-29 20:05:18.978,4.8,5.8,7.0
+1575207,Kelani Ganga,Deraniyagala,0.71,0.0,2026-11-29 21:04:16.399,4.8,5.8,7.0
+1575243,Kelani Ganga,Deraniyagala,0.74,0.0,2026-11-29 22:03:45.492,4.8,5.8,7.0
+1575273,Kelani Ganga,Deraniyagala,0.75,0.0,2026-11-29 23:03:22.096,4.8,5.8,7.0
+1575316,Kelani Ganga,Deraniyagala,0.76,0.0,2026-11-30 00:04:33.346,4.8,5.8,7.0
+1575347,Kelani Ganga,Deraniyagala,0.76,0.0,2026-11-30 01:04:20.193,4.8,5.8,7.0
+1575387,Kelani Ganga,Deraniyagala,0.75,0.0,2026-11-30 02:14:16.673,4.8,5.8,7.0
+1575414,Kelani Ganga,Deraniyagala,0.79,0.0,2026-11-30 03:04:22.690,4.8,5.8,7.0
