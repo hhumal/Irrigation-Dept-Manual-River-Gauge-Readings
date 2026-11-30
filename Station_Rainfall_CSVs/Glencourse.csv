@@ -6838,6 +6838,10 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1574532,Kelani Ganga,Glencourse,11.23,0.0,2026-11-29 04:03:15.264,15.0,15.5,19.0
 1574573,Kelani Ganga,Glencourse,11.21,0.0,2026-11-29 05:03:17.539,15.0,15.5,19.0
 1574613,Kelani Ganga,Glencourse,11.14,0.0,2026-11-29 06:05:30.519,15.0,15.5,19.0
+1574642,Kelani Ganga,Glencourse,11.05,0.0,2026-11-29 07:02:58.698,15.0,15.5,19.0
+1574699,Kelani Ganga,Glencourse,10.9,0.0,2026-11-29 08:07:36.266,15.0,15.5,19.0
+1574736,Kelani Ganga,Glencourse,10.8,0.0,2026-11-29 09:04:40.222,15.0,15.5,19.0
+1574779,Kelani Ganga,Glencourse,10.69,0.0,2026-11-29 10:07:30.694,15.0,15.5,19.0
 1574815,Kelani Ganga,Glencourse,10.63,0.0,2026-11-29 11:05:43.436,15.0,15.5,19.0
 1574861,Kelani Ganga,Glencourse,10.56,0.0,2026-11-29 12:07:31.581,15.0,15.5,19.0
 1574883,Kelani Ganga,Glencourse,10.55,0.0,2026-11-29 13:02:58.413,15.0,15.5,19.0
@@ -6864,3 +6868,13 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1575701,Kelani Ganga,Glencourse,10.05,0.0,2026-11-30 10:06:48.490,15.0,15.5,19.0
 1575729,Kelani Ganga,Glencourse,9.97,0.0,2026-11-30 11:04:15.226,15.0,15.5,19.0
 1575774,Kelani Ganga,Glencourse,9.95,0.0,2026-11-30 12:04:06.738,15.0,15.5,19.0
+1575977,Kelani Ganga,Glencourse,9.85,0.0,2026-11-30 17:04:58.976,15.0,15.5,19.0
+1576013,Kelani Ganga,Glencourse,9.78,0.0,2026-11-30 18:03:44.639,15.0,15.5,19.0
+1576045,Kelani Ganga,Glencourse,9.73,0.0,2026-11-30 19:05:20.548,15.0,15.5,19.0
+1576078,Kelani Ganga,Glencourse,9.76,0.0,2026-11-30 20:03:15.573,15.0,15.5,19.0
+1576110,Kelani Ganga,Glencourse,9.8,0.0,2026-11-30 21:02:08.556,15.0,15.5,19.0
+1576144,Kelani Ganga,Glencourse,9.96,0.0,2026-11-30 22:01:22.814,15.0,15.5,19.0
+1576177,Kelani Ganga,Glencourse,9.99,0.0,2026-11-30 23:00:54.151,15.0,15.5,19.0
+1576214,Kelani Ganga,Glencourse,9.92,0.0,2026-12-01 00:01:34.806,15.0,15.5,19.0
+1576250,Kelani Ganga,Glencourse,9.9,0.0,2026-12-01 01:00:40.992,15.0,15.5,19.0
+1576278,Kelani Ganga,Glencourse,9.9,0.0,2026-12-01 02:00:42.678,15.0,15.5,19.0

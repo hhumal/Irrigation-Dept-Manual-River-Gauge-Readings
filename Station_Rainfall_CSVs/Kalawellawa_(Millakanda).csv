@@ -6220,6 +6220,10 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1574518,Kalu Ganga,Kalawellawa (Millakanda),5.06,0.0,2026-11-29 04:00:59.293,5.0,6.5,8.0
 1574587,Kalu Ganga,Kalawellawa (Millakanda),5.04,0.0,2026-11-29 05:47:01.300,5.0,6.5,8.0
 1574590,Kalu Ganga,Kalawellawa (Millakanda),5.0,0.0,2026-11-29 06:01:12.860,5.0,6.5,8.0
+1574644,Kalu Ganga,Kalawellawa (Millakanda),4.94,0.0,2026-11-29 07:03:03.943,5.0,6.5,8.0
+1574681,Kalu Ganga,Kalawellawa (Millakanda),4.92,0.0,2026-11-29 08:02:38.391,5.0,6.5,8.0
+1574735,Kalu Ganga,Kalawellawa (Millakanda),4.9,0.0,2026-11-29 09:04:03.694,5.0,6.5,8.0
+1574755,Kalu Ganga,Kalawellawa (Millakanda),4.9,0.0,2026-11-29 10:02:28.497,5.0,6.5,8.0
 1574812,Kalu Ganga,Kalawellawa (Millakanda),4.88,0.0,2026-11-29 11:04:46.942,5.0,6.5,8.0
 1574845,Kalu Ganga,Kalawellawa (Millakanda),4.86,0.0,2026-11-29 12:02:52.135,5.0,6.5,8.0
 1574885,Kalu Ganga,Kalawellawa (Millakanda),4.83,0.0,2026-11-29 13:03:20.220,5.0,6.5,8.0
@@ -6243,3 +6247,13 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1575716,Kalu Ganga,Kalawellawa (Millakanda),3.92,0.0,2026-11-30 11:02:13.786,5.0,6.5,8.0
 1575719,Kalu Ganga,Kalawellawa (Millakanda),3.88,0.0,2026-11-30 11:02:46.864,5.0,6.5,8.0
 1575772,Kalu Ganga,Kalawellawa (Millakanda),3.83,0.0,2026-11-30 12:03:38.855,5.0,6.5,8.0
+1575963,Kalu Ganga,Kalawellawa (Millakanda),3.62,0.0,2026-11-30 17:02:53.808,5.0,6.5,8.0
+1575999,Kalu Ganga,Kalawellawa (Millakanda),3.59,0.0,2026-11-30 18:02:16.817,5.0,6.5,8.0
+1576030,Kalu Ganga,Kalawellawa (Millakanda),3.56,0.0,2026-11-30 19:00:55.501,5.0,6.5,8.0
+1576085,Kalu Ganga,Kalawellawa (Millakanda),3.53,0.0,2026-11-30 20:05:11.635,5.0,6.5,8.0
+1576117,Kalu Ganga,Kalawellawa (Millakanda),3.5,0.0,2026-11-30 21:03:42.694,5.0,6.5,8.0
+1576146,Kalu Ganga,Kalawellawa (Millakanda),3.48,0.0,2026-11-30 22:01:35.156,5.0,6.5,8.0
+1576179,Kalu Ganga,Kalawellawa (Millakanda),3.46,0.0,2026-11-30 23:01:05.115,5.0,6.5,8.0
+1576229,Kalu Ganga,Kalawellawa (Millakanda),3.44,0.0,2026-12-01 00:04:09.608,5.0,6.5,8.0
+1576252,Kalu Ganga,Kalawellawa (Millakanda),3.44,0.0,2026-12-01 01:01:28.810,5.0,6.5,8.0
+1576282,Kalu Ganga,Kalawellawa (Millakanda),3.46,0.0,2026-12-01 02:01:41.210,5.0,6.5,8.0

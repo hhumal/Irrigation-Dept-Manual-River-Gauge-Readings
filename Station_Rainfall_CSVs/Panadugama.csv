@@ -6893,6 +6893,10 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1574557,Nilwala Ganga,Panadugama,5.46,0.0,2026-11-29 05:01:09.563,5.0,6.0,7.5
 1574558,Nilwala Ganga,Panadugama,5.46,0.0,2026-11-29 05:01:25.292,5.0,6.0,7.5
 1574606,Nilwala Ganga,Panadugama,5.45,0.0,2026-11-29 06:03:34.764,5.0,6.0,7.5
+1574646,Nilwala Ganga,Panadugama,5.44,0.0,2026-11-29 07:03:42.136,5.0,6.0,7.5
+1574700,Nilwala Ganga,Panadugama,5.42,0.0,2026-11-29 08:07:43.019,5.0,6.0,7.5
+1574741,Nilwala Ganga,Panadugama,5.38,0.0,2026-11-29 09:06:19.712,5.0,6.0,7.5
+1574775,Nilwala Ganga,Panadugama,5.32,0.0,2026-11-29 10:06:18.001,5.0,6.0,7.5
 1574821,Nilwala Ganga,Panadugama,5.27,0.0,2026-11-29 11:07:35.949,5.0,6.0,7.5
 1574865,Nilwala Ganga,Panadugama,5.22,0.0,2026-11-29 12:16:48.045,5.0,6.0,7.5
 1574893,Nilwala Ganga,Panadugama,5.16,0.0,2026-11-29 13:04:45.419,5.0,6.0,7.5
@@ -6917,3 +6921,12 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1575608,Nilwala Ganga,Panadugama,5.92,0.0,2026-11-30 08:04:44.909,5.0,6.0,7.5
 1575666,Nilwala Ganga,Panadugama,5.88,0.0,2026-11-30 09:13:33.637,5.0,6.0,7.5
 1575682,Nilwala Ganga,Panadugama,5.84,0.0,2026-11-30 10:03:28.492,5.0,6.0,7.5
+1576025,Nilwala Ganga,Panadugama,5.4,0.0,2026-11-30 18:21:39.200,5.0,6.0,7.5
+1576056,Nilwala Ganga,Panadugama,5.33,0.0,2026-11-30 19:07:51.826,5.0,6.0,7.5
+1576081,Nilwala Ganga,Panadugama,5.27,0.0,2026-11-30 20:03:56.201,5.0,6.0,7.5
+1576114,Nilwala Ganga,Panadugama,5.22,0.0,2026-11-30 21:02:46.649,5.0,6.0,7.5
+1576149,Nilwala Ganga,Panadugama,5.16,0.0,2026-11-30 22:02:06.791,5.0,6.0,7.5
+1576207,Nilwala Ganga,Panadugama,5.11,0.0,2026-11-30 23:45:45.882,5.0,6.0,7.5
+1576222,Nilwala Ganga,Panadugama,5.06,0.0,2026-12-01 00:02:57.953,5.0,6.0,7.5
+1576275,Nilwala Ganga,Panadugama,5.02,0.0,2026-12-01 01:27:36.033,5.0,6.0,7.5
+1576300,Nilwala Ganga,Panadugama,4.99,0.0,2026-12-01 02:06:30.310,5.0,6.0,7.5
