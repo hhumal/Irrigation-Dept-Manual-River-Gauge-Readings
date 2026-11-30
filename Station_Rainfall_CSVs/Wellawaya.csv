@@ -6837,7 +6837,7 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1574144,Kirindi Oya,Wellawaya,1.49,0.0,2026-11-28 18:00:24.485,4.4,5.4,5.9
 1574188,Kirindi Oya,Wellawaya,1.49,0.0,2026-11-28 19:00:55.662,4.4,5.4,5.9
 1574228,Kirindi Oya,Wellawaya,1.49,0.0,2026-11-28 20:01:06.202,4.4,5.4,5.9
-1574261,Kirindi Oya,Wellawaya,0.49,0.0,2026-11-28 21:00:12.041,4.4,5.4,5.9
+1574261,Kirindi Oya,Wellawaya,1.49,0.0,2026-11-28 21:00:12.041,4.4,5.4,5.9
 1574335,Kirindi Oya,Wellawaya,1.49,0.0,2026-11-28 22:16:15.197,4.4,5.4,5.9
 1574347,Kirindi Oya,Wellawaya,1.49,0.0,2026-11-28 23:02:55.255,4.4,5.4,5.9
 1574350,Kirindi Oya,Wellawaya,1.49,0.0,2026-11-28 23:04:12.151,4.4,5.4,5.9
@@ -6864,3 +6864,12 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1575346,Kirindi Oya,Wellawaya,1.32,0.0,2026-11-30 01:04:09.843,4.4,5.4,5.9
 1575370,Kirindi Oya,Wellawaya,1.36,0.0,2026-11-30 02:02:24.969,4.4,5.4,5.9
 1575400,Kirindi Oya,Wellawaya,1.38,0.0,2026-11-30 03:01:33.746,4.4,5.4,5.9
+1575465,Kirindi Oya,Wellawaya,1.37,0.0,2026-11-30 04:33:08.954,4.4,5.4,5.9
+1575497,Kirindi Oya,Wellawaya,1.37,0.0,2026-11-30 05:08:51.621,4.4,5.4,5.9
+1575531,Kirindi Oya,Wellawaya,1.35,0.0,2026-11-30 06:04:46.814,4.4,5.4,5.9
+1575567,Kirindi Oya,Wellawaya,1.35,0.0,2026-11-30 07:04:30.409,4.4,5.4,5.9
+1575607,Kirindi Oya,Wellawaya,1.35,0.0,2026-11-30 08:04:34.844,4.4,5.4,5.9
+1575642,Kirindi Oya,Wellawaya,1.35,0.0,2026-11-30 09:02:41.985,4.4,5.4,5.9
+1575684,Kirindi Oya,Wellawaya,1.34,0.0,2026-11-30 10:03:44.571,4.4,5.4,5.9
+1575714,Kirindi Oya,Wellawaya,1.34,0.0,2026-11-30 11:01:52.703,4.4,5.4,5.9
+1575768,Kirindi Oya,Wellawaya,1.3,0.0,2026-11-30 12:03:25.883,4.4,5.4,5.9
