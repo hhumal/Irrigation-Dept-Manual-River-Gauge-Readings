@@ -6787,6 +6787,10 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1575706,Mahaweli Ganga,Manampitiya,0.83,0.0,2026-11-30 10:08:58.365,3.0,4.3,6.0
 1575730,Mahaweli Ganga,Manampitiya,0.81,0.0,2026-11-30 11:04:19.217,3.0,4.3,6.0
 1575762,Mahaweli Ganga,Manampitiya,0.8,0.0,2026-11-30 12:02:42.244,3.0,4.3,6.0
+1575810,Mahaweli Ganga,Manampitiya,0.82,0.0,2026-11-30 13:05:08.274,3.0,4.3,6.0
+1575840,Mahaweli Ganga,Manampitiya,0.87,0.0,2026-11-30 14:02:17.084,3.0,4.3,6.0
+1575882,Mahaweli Ganga,Manampitiya,0.93,0.0,2026-11-30 15:02:17.143,3.0,4.3,6.0
+1575933,Mahaweli Ganga,Manampitiya,1.0,0.0,2026-11-30 16:05:19.764,3.0,4.3,6.0
 1575979,Mahaweli Ganga,Manampitiya,1.05,0.0,2026-11-30 17:06:12.885,3.0,4.3,6.0
 1576009,Mahaweli Ganga,Manampitiya,1.09,0.0,2026-11-30 18:03:06.283,3.0,4.3,6.0
 1576043,Mahaweli Ganga,Manampitiya,1.12,0.0,2026-11-30 19:04:21.228,3.0,4.3,6.0
@@ -6797,6 +6801,11 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1576219,Mahaweli Ganga,Manampitiya,1.15,0.0,2026-12-01 00:02:26.348,3.0,4.3,6.0
 1576265,Mahaweli Ganga,Manampitiya,1.14,0.0,2026-12-01 01:05:23.481,3.0,4.3,6.0
 1576279,Mahaweli Ganga,Manampitiya,1.14,0.0,2026-12-01 02:01:12.864,3.0,4.3,6.0
+1576319,Mahaweli Ganga,Manampitiya,1.12,0.0,2026-12-01 03:02:26.195,3.0,4.3,6.0
+1576348,Mahaweli Ganga,Manampitiya,1.11,0.0,2026-12-01 04:01:42.039,3.0,4.3,6.0
+1576385,Mahaweli Ganga,Manampitiya,1.1,0.0,2026-12-01 05:01:25.429,3.0,4.3,6.0
+1576424,Mahaweli Ganga,Manampitiya,1.08,0.0,2026-12-01 06:01:06.814,3.0,4.3,6.0
+1576469,Mahaweli Ganga,Manampitiya,1.03,0.0,2026-12-01 07:01:54.959,3.0,4.3,6.0
 1576683,Mahaweli Ganga,Manampitiya,1.0,0.0,2026-12-01 12:02:33.143,3.0,4.3,6.0
 1576707,Mahaweli Ganga,Manampitiya,1.04,0.0,2026-12-01 13:02:06.264,3.0,4.3,6.0
 1576745,Mahaweli Ganga,Manampitiya,1.07,0.0,2026-12-01 14:01:19.858,3.0,4.3,6.0
@@ -6806,3 +6815,13 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1576919,Mahaweli Ganga,Manampitiya,1.14,0.0,2026-12-01 18:02:24.412,3.0,4.3,6.0
 1576969,Mahaweli Ganga,Manampitiya,1.14,0.0,2026-12-01 19:04:53.945,3.0,4.3,6.0
 1577016,Mahaweli Ganga,Manampitiya,1.14,1.0,2026-12-01 20:17:19.242,3.0,4.3,6.0
+1577523,Mahaweli Ganga,Manampitiya,1.5,0.0,2026-12-02 10:03:51.840,3.0,4.3,6.0
+1577554,Mahaweli Ganga,Manampitiya,1.52,0.0,2026-12-02 11:02:32.947,3.0,4.3,6.0
+1577606,Mahaweli Ganga,Manampitiya,1.54,0.5,2026-12-02 12:03:58.134,3.0,4.3,6.0
+1577636,Mahaweli Ganga,Manampitiya,1.56,0.0,2026-12-02 13:02:52.319,3.0,4.3,6.0
+1577675,Mahaweli Ganga,Manampitiya,1.56,0.0,2026-12-02 14:03:22.609,3.0,4.3,6.0
+1577711,Mahaweli Ganga,Manampitiya,1.56,0.0,2026-12-02 15:01:41.596,3.0,4.3,6.0
+1577754,Mahaweli Ganga,Manampitiya,1.57,0.0,2026-12-02 16:03:34.685,3.0,4.3,6.0
+1577803,Mahaweli Ganga,Manampitiya,1.58,6.0,2026-12-02 17:04:02.388,3.0,4.3,6.0
+1577848,Mahaweli Ganga,Manampitiya,1.6,2.3,2026-12-02 18:04:58.561,3.0,4.3,6.0
+1577888,Mahaweli Ganga,Manampitiya,1.63,2.5,2026-12-02 19:06:51.704,3.0,4.3,6.0

@@ -6784,6 +6784,11 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1575676,Kelani Ganga,Kithulgala,1.33,0.0,2026-11-30 10:02:02.852,3.0,4.0,6.0
 1575727,Kelani Ganga,Kithulgala,1.48,0.0,2026-11-30 11:04:01.027,3.0,4.0,6.0
 1575757,Kelani Ganga,Kithulgala,1.5,0.0,2026-11-30 12:02:15.977,3.0,4.0,6.0
+1575805,Kelani Ganga,Kithulgala,1.72,0.0,2026-11-30 13:03:36.381,3.0,4.0,6.0
+1575850,Kelani Ganga,Kithulgala,1.72,0.0,2026-11-30 14:04:39.664,3.0,4.0,6.0
+1575874,Kelani Ganga,Kithulgala,1.72,0.0,2026-11-30 15:01:16.919,3.0,4.0,6.0
+1575925,Kelani Ganga,Kithulgala,1.47,0.0,2026-11-30 16:03:48.504,3.0,4.0,6.0
+1575955,Kelani Ganga,Kithulgala,1.78,0.0,2026-11-30 17:02:32.645,3.0,4.0,6.0
 1575996,Kelani Ganga,Kithulgala,1.69,0.0,2026-11-30 18:02:00.581,3.0,4.0,6.0
 1576060,Kelani Ganga,Kithulgala,1.98,0.0,2026-11-30 19:10:20.774,3.0,4.0,6.0
 1576100,Kelani Ganga,Kithulgala,1.83,0.0,2026-11-30 20:19:47.419,3.0,4.0,6.0
@@ -6793,6 +6798,11 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1576223,Kelani Ganga,Kithulgala,1.74,0.0,2026-12-01 00:03:15.451,3.0,4.0,6.0
 1576258,Kelani Ganga,Kithulgala,1.8,0.0,2026-12-01 01:02:29.658,3.0,4.0,6.0
 1576295,Kelani Ganga,Kithulgala,1.8,0.0,2026-12-01 02:03:06.333,3.0,4.0,6.0
+1576324,Kelani Ganga,Kithulgala,1.82,0.0,2026-12-01 03:03:54.058,3.0,4.0,6.0
+1576358,Kelani Ganga,Kithulgala,1.82,0.0,2026-12-01 04:02:57.273,3.0,4.0,6.0
+1576418,Kelani Ganga,Kithulgala,1.82,0.0,2026-12-01 05:54:29.737,3.0,4.0,6.0
+1576440,Kelani Ganga,Kithulgala,1.9,0.0,2026-12-01 06:03:33.478,3.0,4.0,6.0
+1576477,Kelani Ganga,Kithulgala,1.95,0.0,2026-12-01 07:03:16.243,3.0,4.0,6.0
 1576679,Kelani Ganga,Kithulgala,1.46,0.0,2026-12-01 12:02:10.522,3.0,4.0,6.0
 1576710,Kelani Ganga,Kithulgala,1.5,0.0,2026-12-01 13:02:10.556,3.0,4.0,6.0
 1576774,Kelani Ganga,Kithulgala,1.71,0.0,2026-12-01 14:08:01.142,3.0,4.0,6.0
@@ -6802,3 +6812,13 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1576939,Kelani Ganga,Kithulgala,1.75,3.0,2026-12-01 18:05:38.249,3.0,4.0,6.0
 1576956,Kelani Ganga,Kithulgala,1.92,0.0,2026-12-01 19:03:00.175,3.0,4.0,6.0
 1576990,Kelani Ganga,Kithulgala,1.82,0.0,2026-12-01 20:02:44.863,3.0,4.0,6.0
+1577515,Kelani Ganga,Kithulgala,1.67,0.0,2026-12-02 10:02:13.699,3.0,4.0,6.0
+1577552,Kelani Ganga,Kithulgala,1.7,0.0,2026-12-02 11:02:21.267,3.0,4.0,6.0
+1577590,Kelani Ganga,Kithulgala,1.7,0.0,2026-12-02 12:02:09.455,3.0,4.0,6.0
+1577650,Kelani Ganga,Kithulgala,1.71,1.5,2026-12-02 13:05:19.511,3.0,4.0,6.0
+1577677,Kelani Ganga,Kithulgala,1.75,9.0,2026-12-02 14:03:37.992,3.0,4.0,6.0
+1577712,Kelani Ganga,Kithulgala,1.78,9.2,2026-12-02 15:01:43.700,3.0,4.0,6.0
+1577761,Kelani Ganga,Kithulgala,1.85,12.0,2026-12-02 16:04:32.554,3.0,4.0,6.0
+1577796,Kelani Ganga,Kithulgala,1.85,6.0,2026-12-02 17:02:46.949,3.0,4.0,6.0
+1577836,Kelani Ganga,Kithulgala,2.07,0.0,2026-12-02 18:03:05.967,3.0,4.0,6.0
+1577890,Kelani Ganga,Kithulgala,2.05,0.0,2026-12-02 19:07:35.473,3.0,4.0,6.0
