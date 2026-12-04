@@ -7270,6 +7270,13 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1577785,Deduru Oya,Moragaswewa,0.44,0.0,2026-12-02 17:00:46.427,4.75,6.0,7.0
 1577841,Deduru Oya,Moragaswewa,0.43,0.0,2026-12-02 18:03:36.385,4.75,6.0,7.0
 1577880,Deduru Oya,Moragaswewa,0.43,0.0,2026-12-02 19:03:25.569,4.75,6.0,7.0
+1577926,Deduru Oya,Moragaswewa,0.43,0.0,2026-12-02 20:06:27.621,4.75,6.0,7.0
+1577939,Deduru Oya,Moragaswewa,0.42,0.0,2026-12-02 21:00:26.571,4.75,6.0,7.0
+1577976,Deduru Oya,Moragaswewa,0.42,0.25,2026-12-02 22:01:14.279,4.75,6.0,7.0
+1578028,Deduru Oya,Moragaswewa,0.42,0.0,2026-12-02 23:03:21.776,4.75,6.0,7.0
+1578091,Deduru Oya,Moragaswewa,0.41,0.0,2026-12-03 01:01:36.899,4.75,6.0,7.0
+1578114,Deduru Oya,Moragaswewa,0.41,0.0,2026-12-03 02:01:15.453,4.75,6.0,7.0
+1578146,Deduru Oya,Moragaswewa,0.41,0.0,2026-12-03 03:01:05.917,4.75,6.0,7.0
 1578556,Deduru Oya,Moragaswewa,0.45,0.0,2026-12-03 13:02:36.784,4.75,6.0,7.0
 1578587,Deduru Oya,Moragaswewa,0.45,0.0,2026-12-03 14:02:06.639,4.75,6.0,7.0
 1578610,Deduru Oya,Moragaswewa,0.45,0.0,2026-12-03 14:05:31.320,4.75,6.0,7.0
@@ -7283,3 +7290,13 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1578860,Deduru Oya,Moragaswewa,0.76,0.0,2026-12-03 21:00:39.082,4.75,6.0,7.0
 1578901,Deduru Oya,Moragaswewa,0.95,0.0,2026-12-03 22:01:39.199,4.75,6.0,7.0
 1578939,Deduru Oya,Moragaswewa,1.23,0.0,2026-12-03 23:02:26.601,4.75,6.0,7.0
+1579180,Deduru Oya,Moragaswewa,1.68,1.1,2026-12-04 06:02:20.363,4.75,6.0,7.0
+1579224,Deduru Oya,Moragaswewa,1.71,0.25,2026-12-04 07:01:38.765,4.75,6.0,7.0
+1579281,Deduru Oya,Moragaswewa,1.73,0.0,2026-12-04 08:03:51.692,4.75,6.0,7.0
+1579332,Deduru Oya,Moragaswewa,1.75,0.0,2026-12-04 09:07:41.099,4.75,6.0,7.0
+1579349,Deduru Oya,Moragaswewa,1.77,0.0,2026-12-04 10:02:42.778,4.75,6.0,7.0
+1579381,Deduru Oya,Moragaswewa,1.8,0.0,2026-12-04 11:01:21.716,4.75,6.0,7.0
+1579442,Deduru Oya,Moragaswewa,1.84,0.0,2026-12-04 12:04:57.330,4.75,6.0,7.0
+1579457,Deduru Oya,Moragaswewa,1.91,0.0,2026-12-04 13:00:36.078,4.75,6.0,7.0
+1579505,Deduru Oya,Moragaswewa,2.02,0.0,2026-12-04 14:01:59.276,4.75,6.0,7.0
+1579551,Deduru Oya,Moragaswewa,2.11,0.0,2026-12-04 15:02:47.173,4.75,6.0,7.0

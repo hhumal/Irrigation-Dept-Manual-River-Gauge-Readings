@@ -6827,6 +6827,11 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1577813,Kelani Ganga,Nagalagam Street,1.8,0.0,2026-12-02 17:06:23.294,4.0,5.0,7.0
 1577857,Kelani Ganga,Nagalagam Street,1.9,0.0,2026-12-02 18:07:51.748,4.0,5.0,7.0
 1577883,Kelani Ganga,Nagalagam Street,2.1,0.0,2026-12-02 19:04:33.750,4.0,5.0,7.0
+1577923,Kelani Ganga,Nagalagam Street,2.3,0.0,2026-12-02 20:05:44.481,4.0,5.0,7.0
+1577964,Kelani Ganga,Nagalagam Street,2.3,0.0,2026-12-02 21:06:35.101,4.0,5.0,7.0
+1577987,Kelani Ganga,Nagalagam Street,2.3,0.0,2026-12-02 22:03:14.235,4.0,5.0,7.0
+1578037,Kelani Ganga,Nagalagam Street,2.3,0.0,2026-12-02 23:07:25.837,4.0,5.0,7.0
+1578076,Kelani Ganga,Nagalagam Street,2.2,0.0,2026-12-03 00:12:58.482,4.0,5.0,7.0
 1578613,Kelani Ganga,Nagalagam Street,1.5,0.0,2026-12-03 14:06:39.118,4.0,5.0,7.0
 1578623,Kelani Ganga,Nagalagam Street,1.5,0.0,2026-12-03 15:01:19.340,4.0,5.0,7.0
 1578665,Kelani Ganga,Nagalagam Street,1.6,0.0,2026-12-03 16:01:44.056,4.0,5.0,7.0
@@ -6837,3 +6842,13 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1578866,Kelani Ganga,Nagalagam Street,2.3,0.0,2026-12-03 21:02:07.742,4.0,5.0,7.0
 1578896,Kelani Ganga,Nagalagam Street,2.5,0.0,2026-12-03 22:00:34.965,4.0,5.0,7.0
 1578954,Kelani Ganga,Nagalagam Street,2.5,0.0,2026-12-03 23:05:46.073,4.0,5.0,7.0
+1579199,Kelani Ganga,Nagalagam Street,1.7,0.0,2026-12-04 06:04:21.454,4.0,5.0,7.0
+1579248,Kelani Ganga,Nagalagam Street,1.8,0.0,2026-12-04 07:06:46.961,4.0,5.0,7.0
+1579276,Kelani Ganga,Nagalagam Street,1.9,0.0,2026-12-04 08:02:49.705,4.0,5.0,7.0
+1579318,Kelani Ganga,Nagalagam Street,2.0,0.0,2026-12-04 09:04:01.741,4.0,5.0,7.0
+1579369,Kelani Ganga,Nagalagam Street,2.1,0.0,2026-12-04 10:09:07.397,4.0,5.0,7.0
+1579384,Kelani Ganga,Nagalagam Street,2.1,0.0,2026-12-04 11:02:16.141,4.0,5.0,7.0
+1579436,Kelani Ganga,Nagalagam Street,1.95,0.0,2026-12-04 12:04:01.798,4.0,5.0,7.0
+1579475,Kelani Ganga,Nagalagam Street,1.7,0.0,2026-12-04 13:03:37.880,4.0,5.0,7.0
+1579517,Kelani Ganga,Nagalagam Street,1.5,0.0,2026-12-04 14:02:55.488,4.0,5.0,7.0
+1579569,Kelani Ganga,Nagalagam Street,1.4,0.0,2026-12-04 15:06:52.131,4.0,5.0,7.0
