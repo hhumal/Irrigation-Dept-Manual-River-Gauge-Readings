@@ -6319,6 +6319,11 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1578884,Maduru Oya,Padiyathalawa,2.0,1.0,2026-12-03 21:05:28.806,4.0,4.5,6.0
 1578909,Maduru Oya,Padiyathalawa,1.6,0.0,2026-12-03 22:02:58.650,4.0,4.5,6.0
 1578947,Maduru Oya,Padiyathalawa,1.3,0.0,2026-12-03 23:03:46.008,4.0,4.5,6.0
+1578971,Maduru Oya,Padiyathalawa,1.2,0.0,2026-12-04 00:02:32.980,4.0,4.5,6.0
+1579023,Maduru Oya,Padiyathalawa,1.1,0.0,2026-12-04 01:05:23.328,4.0,4.5,6.0
+1579054,Maduru Oya,Padiyathalawa,1.1,0.0,2026-12-04 02:05:53.301,4.0,4.5,6.0
+1579090,Maduru Oya,Padiyathalawa,1.1,0.0,2026-12-04 03:06:22.592,4.0,4.5,6.0
+1579126,Maduru Oya,Padiyathalawa,1.1,0.0,2026-12-04 04:06:53.439,4.0,4.5,6.0
 1579163,Maduru Oya,Padiyathalawa,1.1,0.0,2026-12-04 05:07:23.591,4.0,4.5,6.0
 1579173,Maduru Oya,Padiyathalawa,1.0,2.0,2026-12-04 06:00:27.547,4.0,4.5,6.0
 1579247,Maduru Oya,Padiyathalawa,1.0,0.0,2026-12-04 07:06:46.146,4.0,4.5,6.0
@@ -6350,3 +6355,13 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1580254,Maduru Oya,Padiyathalawa,1.8,0.0,2026-12-05 10:01:13.166,4.0,4.5,6.0
 1580294,Maduru Oya,Padiyathalawa,1.8,0.6,2026-12-05 11:01:10.975,4.0,4.5,6.0
 1580368,Maduru Oya,Padiyathalawa,1.7,0.2,2026-12-05 12:06:28.404,4.0,4.5,6.0
+1580400,Maduru Oya,Padiyathalawa,1.6,1.0,2026-12-05 13:04:31.053,4.0,4.5,6.0
+1580447,Maduru Oya,Padiyathalawa,1.58,0.2,2026-12-05 14:10:49.791,4.0,4.5,6.0
+1580477,Maduru Oya,Padiyathalawa,1.56,1.1,2026-12-05 15:05:13.981,4.0,4.5,6.0
+1580502,Maduru Oya,Padiyathalawa,1.56,2.6,2026-12-05 16:02:00.067,4.0,4.5,6.0
+1580550,Maduru Oya,Padiyathalawa,2.1,1.2,2026-12-05 17:03:12.570,4.0,4.5,6.0
+1580613,Maduru Oya,Padiyathalawa,3.7,0.6,2026-12-05 18:11:00.294,4.0,4.5,6.0
+1580637,Maduru Oya,Padiyathalawa,3.75,0.5,2026-12-05 19:03:58.669,4.0,4.5,6.0
+1580679,Maduru Oya,Padiyathalawa,3.95,0.2,2026-12-05 20:05:22.601,4.0,4.5,6.0
+1580714,Maduru Oya,Padiyathalawa,4.0,0.2,2026-12-05 21:05:20.346,4.0,4.5,6.0
+1580742,Maduru Oya,Padiyathalawa,4.0,0.4,2026-12-05 22:03:13.689,4.0,4.5,6.0

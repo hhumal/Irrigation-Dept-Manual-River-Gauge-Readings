@@ -6867,6 +6867,11 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1578873,Kelani Ganga,Kithulgala,1.85,0.0,2026-12-03 21:03:11.257,3.0,4.0,6.0
 1578916,Kelani Ganga,Kithulgala,1.68,0.0,2026-12-03 22:04:12.626,3.0,4.0,6.0
 1578944,Kelani Ganga,Kithulgala,1.69,0.0,2026-12-03 23:02:52.749,3.0,4.0,6.0
+1578982,Kelani Ganga,Kithulgala,1.69,0.0,2026-12-04 00:03:47.665,3.0,4.0,6.0
+1579018,Kelani Ganga,Kithulgala,1.69,0.0,2026-12-04 01:03:45.621,3.0,4.0,6.0
+1579045,Kelani Ganga,Kithulgala,1.69,0.0,2026-12-04 02:04:00.271,3.0,4.0,6.0
+1579074,Kelani Ganga,Kithulgala,1.69,0.0,2026-12-04 03:03:08.446,3.0,4.0,6.0
+1579111,Kelani Ganga,Kithulgala,1.65,0.0,2026-12-04 04:02:28.495,3.0,4.0,6.0
 1579160,Kelani Ganga,Kithulgala,1.69,0.0,2026-12-04 05:04:30.440,3.0,4.0,6.0
 1579184,Kelani Ganga,Kithulgala,1.79,0.0,2026-12-04 06:03:00.510,3.0,4.0,6.0
 1579237,Kelani Ganga,Kithulgala,1.99,0.0,2026-12-04 07:03:57.008,3.0,4.0,6.0
@@ -6899,3 +6904,13 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1580269,Kelani Ganga,Kithulgala,1.71,2.2,2026-12-05 10:03:37.313,3.0,4.0,6.0
 1580329,Kelani Ganga,Kithulgala,1.75,2.0,2026-12-05 11:10:30.505,3.0,4.0,6.0
 1580342,Kelani Ganga,Kithulgala,1.73,0.0,2026-12-05 12:01:52.420,3.0,4.0,6.0
+1580378,Kelani Ganga,Kithulgala,1.73,0.0,2026-12-05 13:01:45.637,3.0,4.0,6.0
+1580420,Kelani Ganga,Kithulgala,1.75,0.0,2026-12-05 14:02:11.330,3.0,4.0,6.0
+1580466,Kelani Ganga,Kithulgala,1.75,0.0,2026-12-05 15:02:32.814,3.0,4.0,6.0
+1580499,Kelani Ganga,Kithulgala,1.73,0.0,2026-12-05 16:01:38.856,3.0,4.0,6.0
+1580537,Kelani Ganga,Kithulgala,1.79,0.0,2026-12-05 17:01:19.286,3.0,4.0,6.0
+1580584,Kelani Ganga,Kithulgala,1.68,0.0,2026-12-05 18:01:47.893,3.0,4.0,6.0
+1580632,Kelani Ganga,Kithulgala,1.96,0.0,2026-12-05 19:03:00.401,3.0,4.0,6.0
+1580675,Kelani Ganga,Kithulgala,1.68,0.8,2026-12-05 20:04:46.558,3.0,4.0,6.0
+1580709,Kelani Ganga,Kithulgala,1.67,0.0,2026-12-05 21:03:18.994,3.0,4.0,6.0
+1580762,Kelani Ganga,Kithulgala,1.67,2.5,2026-12-05 22:09:34.911,3.0,4.0,6.0

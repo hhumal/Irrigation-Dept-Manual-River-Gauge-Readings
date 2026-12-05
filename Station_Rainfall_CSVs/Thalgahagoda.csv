@@ -6787,6 +6787,12 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1578847,Nilwala Ganga,Thalgahagoda,1.43,0.0,2026-12-03 20:07:37.136,1.4,1.7,2.8
 1578874,Nilwala Ganga,Thalgahagoda,1.45,0.0,2026-12-03 21:03:13.851,1.4,1.7,2.8
 1578899,Nilwala Ganga,Thalgahagoda,1.45,0.0,2026-12-03 22:01:22.719,1.4,1.7,2.8
+1578986,Nilwala Ganga,Thalgahagoda,1.45,0.0,2026-12-04 00:04:34.673,1.4,1.7,2.8
+1579027,Nilwala Ganga,Thalgahagoda,1.45,0.0,2026-12-04 01:08:20.045,1.4,1.7,2.8
+1579035,Nilwala Ganga,Thalgahagoda,1.48,0.0,2026-12-04 02:00:35.252,1.4,1.7,2.8
+1579103,Nilwala Ganga,Thalgahagoda,1.5,0.0,2026-12-04 03:52:45.776,1.4,1.7,2.8
+1579108,Nilwala Ganga,Thalgahagoda,1.52,0.0,2026-12-04 04:01:33.660,1.4,1.7,2.8
+1579142,Nilwala Ganga,Thalgahagoda,1.52,0.0,2026-12-04 05:01:10.259,1.4,1.7,2.8
 1579176,Nilwala Ganga,Thalgahagoda,1.53,0.0,2026-12-04 06:01:07.764,1.4,1.7,2.8
 1579245,Nilwala Ganga,Thalgahagoda,1.53,0.0,2026-12-04 07:05:36.201,1.4,1.7,2.8
 1579292,Nilwala Ganga,Thalgahagoda,1.53,0.0,2026-12-04 08:12:02.398,1.4,1.7,2.8
@@ -6819,3 +6825,14 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1580253,Nilwala Ganga,Thalgahagoda,1.51,0.0,2026-12-05 10:00:55.679,1.4,1.7,2.8
 1580326,Nilwala Ganga,Thalgahagoda,1.51,0.0,2026-12-05 11:08:37.158,1.4,1.7,2.8
 1580338,Nilwala Ganga,Thalgahagoda,1.5,0.0,2026-12-05 12:01:33.131,1.4,1.7,2.8
+1580383,Nilwala Ganga,Thalgahagoda,1.52,2.3,2026-12-05 13:02:20.187,1.4,1.7,2.8
+1580432,Nilwala Ganga,Thalgahagoda,1.52,0.0,2026-12-05 14:03:39.113,1.4,1.7,2.8
+1580450,Nilwala Ganga,Thalgahagoda,1.52,0.0,2026-12-05 14:26:06.963,1.4,1.7,2.8
+1580476,Nilwala Ganga,Thalgahagoda,1.52,8.3,2026-12-05 15:04:53.296,1.4,1.7,2.8
+1580505,Nilwala Ganga,Thalgahagoda,1.51,0.0,2026-12-05 16:02:38.616,1.4,1.7,2.8
+1580538,Nilwala Ganga,Thalgahagoda,1.51,0.0,2026-12-05 17:01:21.205,1.4,1.7,2.8
+1580579,Nilwala Ganga,Thalgahagoda,1.51,0.0,2026-12-05 18:01:25.681,1.4,1.7,2.8
+1580646,Nilwala Ganga,Thalgahagoda,1.51,0.0,2026-12-05 19:07:11.980,1.4,1.7,2.8
+1580664,Nilwala Ganga,Thalgahagoda,1.51,0.0,2026-12-05 20:03:19.162,1.4,1.7,2.8
+1580725,Nilwala Ganga,Thalgahagoda,1.51,0.0,2026-12-05 21:06:40.932,1.4,1.7,2.8
+1580746,Nilwala Ganga,Thalgahagoda,1.51,0.0,2026-12-05 22:03:26.640,1.4,1.7,2.8

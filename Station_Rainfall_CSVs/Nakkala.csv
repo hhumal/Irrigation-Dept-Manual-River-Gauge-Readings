@@ -7005,6 +7005,12 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1578864,Kumbukkan Oya,Nakkala,2.67,0.8,2026-12-03 21:01:31.281,5.0,6.0,7.5
 1578911,Kumbukkan Oya,Nakkala,2.96,0.7,2026-12-03 22:03:12.472,5.0,6.0,7.5
 1578946,Kumbukkan Oya,Nakkala,2.71,0.0,2026-12-03 23:03:30.870,5.0,6.0,7.5
+1578975,Kumbukkan Oya,Nakkala,2.41,0.7,2026-12-04 00:02:39.683,5.0,6.0,7.5
+1579015,Kumbukkan Oya,Nakkala,2.18,0.5,2026-12-04 01:02:47.136,5.0,6.0,7.5
+1579038,Kumbukkan Oya,Nakkala,1.99,0.0,2026-12-04 02:01:30.895,5.0,6.0,7.5
+1579082,Kumbukkan Oya,Nakkala,1.84,0.8,2026-12-04 03:04:21.937,5.0,6.0,7.5
+1579107,Kumbukkan Oya,Nakkala,1.72,0.0,2026-12-04 04:01:13.263,5.0,6.0,7.5
+1579150,Kumbukkan Oya,Nakkala,1.66,0.0,2026-12-04 05:02:59.251,5.0,6.0,7.5
 1579182,Kumbukkan Oya,Nakkala,1.59,0.0,2026-12-04 06:02:57.699,5.0,6.0,7.5
 1579218,Kumbukkan Oya,Nakkala,1.55,0.0,2026-12-04 07:01:04.596,5.0,6.0,7.5
 1579265,Kumbukkan Oya,Nakkala,1.49,0.0,2026-12-04 08:01:26.081,5.0,6.0,7.5
@@ -7036,3 +7042,13 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1580265,Kumbukkan Oya,Nakkala,1.43,0.0,2026-12-05 10:02:37.696,5.0,6.0,7.5
 1580301,Kumbukkan Oya,Nakkala,1.42,0.0,2026-12-05 11:02:40.641,5.0,6.0,7.5
 1580357,Kumbukkan Oya,Nakkala,1.41,1.0,2026-12-05 12:03:57.334,5.0,6.0,7.5
+1580375,Kumbukkan Oya,Nakkala,1.4,0.0,2026-12-05 13:01:33.759,5.0,6.0,7.5
+1580418,Kumbukkan Oya,Nakkala,1.65,0.4,2026-12-05 14:01:57.308,5.0,6.0,7.5
+1580454,Kumbukkan Oya,Nakkala,1.71,0.0,2026-12-05 15:01:02.500,5.0,6.0,7.5
+1580528,Kumbukkan Oya,Nakkala,1.61,0.5,2026-12-05 16:07:36.418,5.0,6.0,7.5
+1580544,Kumbukkan Oya,Nakkala,1.55,5.1,2026-12-05 17:02:30.923,5.0,6.0,7.5
+1580590,Kumbukkan Oya,Nakkala,1.53,0.0,2026-12-05 18:02:17.138,5.0,6.0,7.5
+1580619,Kumbukkan Oya,Nakkala,1.56,0.0,2026-12-05 19:01:05.781,5.0,6.0,7.5
+1580670,Kumbukkan Oya,Nakkala,1.68,0.0,2026-12-05 20:04:07.586,5.0,6.0,7.5
+1580710,Kumbukkan Oya,Nakkala,1.7,0.2,2026-12-05 21:04:08.103,5.0,6.0,7.5
+1580741,Kumbukkan Oya,Nakkala,1.95,0.5,2026-12-05 22:02:42.962,5.0,6.0,7.5

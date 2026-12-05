@@ -6894,6 +6894,10 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1578865,Walawe Ganga,Moraketiya,1.2,0.0,2026-12-03 21:01:33.453,3.0,5.0,7.0
 1578915,Walawe Ganga,Moraketiya,1.4,0.0,2026-12-03 22:04:06.942,3.0,5.0,7.0
 1578932,Walawe Ganga,Moraketiya,1.45,0.0,2026-12-03 23:00:45.450,3.0,5.0,7.0
+1578992,Walawe Ganga,Moraketiya,1.5,0.0,2026-12-04 00:08:02.309,3.0,5.0,7.0
+1579033,Walawe Ganga,Moraketiya,1.7,0.0,2026-12-04 02:00:20.948,3.0,5.0,7.0
+1579104,Walawe Ganga,Moraketiya,1.65,0.0,2026-12-04 04:00:13.249,3.0,5.0,7.0
+1579140,Walawe Ganga,Moraketiya,1.6,0.0,2026-12-04 05:00:22.843,3.0,5.0,7.0
 1579189,Walawe Ganga,Moraketiya,1.5,0.0,2026-12-04 06:03:26.889,3.0,5.0,7.0
 1579249,Walawe Ganga,Moraketiya,1.68,0.0,2026-12-04 07:08:00.537,3.0,5.0,7.0
 1579259,Walawe Ganga,Moraketiya,1.75,0.0,2026-12-04 08:00:12.182,3.0,5.0,7.0
@@ -6925,3 +6929,12 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1580286,Walawe Ganga,Moraketiya,1.72,0.0,2026-12-05 10:12:22.142,3.0,5.0,7.0
 1580330,Walawe Ganga,Moraketiya,1.72,0.0,2026-12-05 11:12:56.228,3.0,5.0,7.0
 1580339,Walawe Ganga,Moraketiya,1.72,0.0,2026-12-05 12:01:34.330,3.0,5.0,7.0
+1580445,Walawe Ganga,Moraketiya,1.72,0.0,2026-12-05 14:08:39.002,3.0,5.0,7.0
+1580474,Walawe Ganga,Moraketiya,1.72,0.0,2026-12-05 15:04:32.019,3.0,5.0,7.0
+1580533,Walawe Ganga,Moraketiya,1.72,0.0,2026-12-05 16:25:55.653,3.0,5.0,7.0
+1580570,Walawe Ganga,Moraketiya,1.77,0.0,2026-12-05 17:09:41.785,3.0,5.0,7.0
+1580578,Walawe Ganga,Moraketiya,1.77,0.0,2026-12-05 18:01:19.098,3.0,5.0,7.0
+1580640,Walawe Ganga,Moraketiya,1.74,0.0,2026-12-05 19:04:26.776,3.0,5.0,7.0
+1580655,Walawe Ganga,Moraketiya,1.74,0.0,2026-12-05 20:00:44.443,3.0,5.0,7.0
+1580697,Walawe Ganga,Moraketiya,1.74,0.0,2026-12-05 21:01:56.953,3.0,5.0,7.0
+1580744,Walawe Ganga,Moraketiya,1.73,0.0,2026-12-05 22:03:21.480,3.0,5.0,7.0

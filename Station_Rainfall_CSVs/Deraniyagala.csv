@@ -6906,6 +6906,11 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1578880,Kelani Ganga,Deraniyagala,0.9,0.8,2026-12-03 21:03:51.953,4.8,5.8,7.0
 1578904,Kelani Ganga,Deraniyagala,0.94,0.0,2026-12-03 22:02:09.018,4.8,5.8,7.0
 1578948,Kelani Ganga,Deraniyagala,0.89,0.0,2026-12-03 23:04:23.644,4.8,5.8,7.0
+1578987,Kelani Ganga,Deraniyagala,0.86,0.0,2026-12-04 00:04:58.276,4.8,5.8,7.0
+1579022,Kelani Ganga,Deraniyagala,0.83,0.0,2026-12-04 01:04:55.052,4.8,5.8,7.0
+1579095,Kelani Ganga,Deraniyagala,0.83,0.0,2026-12-04 03:10:02.195,4.8,5.8,7.0
+1579097,Kelani Ganga,Deraniyagala,0.8,0.0,2026-12-04 03:10:28.669,4.8,5.8,7.0
+1579138,Kelani Ganga,Deraniyagala,0.79,0.0,2026-12-04 04:52:30.097,4.8,5.8,7.0
 1579171,Kelani Ganga,Deraniyagala,0.75,0.0,2026-12-04 05:48:01.367,4.8,5.8,7.0
 1579202,Kelani Ganga,Deraniyagala,0.71,0.0,2026-12-04 06:04:41.182,4.8,5.8,7.0
 1579239,Kelani Ganga,Deraniyagala,0.68,0.0,2026-12-04 07:04:23.128,4.8,5.8,7.0
@@ -6937,3 +6942,13 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1580275,Kelani Ganga,Deraniyagala,0.56,0.0,2026-12-05 10:05:00.718,4.8,5.8,7.0
 1580304,Kelani Ganga,Deraniyagala,0.48,0.0,2026-12-05 11:03:52.952,4.8,5.8,7.0
 1580364,Kelani Ganga,Deraniyagala,0.48,0.0,2026-12-05 12:05:14.366,4.8,5.8,7.0
+1580382,Kelani Ganga,Deraniyagala,0.53,0.0,2026-12-05 13:02:17.675,4.8,5.8,7.0
+1580423,Kelani Ganga,Deraniyagala,0.57,0.0,2026-12-05 14:02:37.459,4.8,5.8,7.0
+1580473,Kelani Ganga,Deraniyagala,0.58,0.0,2026-12-05 15:04:31.675,4.8,5.8,7.0
+1580509,Kelani Ganga,Deraniyagala,0.58,0.0,2026-12-05 16:02:58.354,4.8,5.8,7.0
+1580548,Kelani Ganga,Deraniyagala,0.52,0.0,2026-12-05 17:03:04.212,4.8,5.8,7.0
+1580608,Kelani Ganga,Deraniyagala,0.49,0.0,2026-12-05 18:05:27.388,4.8,5.8,7.0
+1580645,Kelani Ganga,Deraniyagala,0.48,0.0,2026-12-05 19:05:51.844,4.8,5.8,7.0
+1580671,Kelani Ganga,Deraniyagala,0.46,0.0,2026-12-05 20:04:13.183,4.8,5.8,7.0
+1580702,Kelani Ganga,Deraniyagala,0.53,0.0,2026-12-05 21:02:56.086,4.8,5.8,7.0
+1580751,Kelani Ganga,Deraniyagala,0.57,1.5,2026-12-05 22:04:05.083,4.8,5.8,7.0
