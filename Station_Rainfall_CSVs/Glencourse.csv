@@ -7007,6 +7007,8 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1580950,Kelani Ganga,Glencourse,9.96,0.0,2026-12-06 04:02:29.726,15.0,15.5,19.0
 1580991,Kelani Ganga,Glencourse,9.89,0.0,2026-12-06 05:03:07.534,15.0,15.5,19.0
 1581039,Kelani Ganga,Glencourse,9.87,0.0,2026-12-06 06:03:40.653,15.0,15.5,19.0
+1581088,Kelani Ganga,Glencourse,9.88,1.2,2026-12-06 07:07:21.710,15.0,15.5,19.0
+1581115,Kelani Ganga,Glencourse,9.87,0.0,2026-12-06 08:03:34.681,15.0,15.5,19.0
 1581164,Kelani Ganga,Glencourse,9.85,0.0,2026-12-06 09:05:32.706,15.0,15.5,19.0
 1581201,Kelani Ganga,Glencourse,9.82,0.0,2026-12-06 10:05:34.395,15.0,15.5,19.0
 1581249,Kelani Ganga,Glencourse,9.78,0.0,2026-12-06 11:08:20.472,15.0,15.5,19.0
@@ -7035,3 +7037,15 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1582135,Kelani Ganga,Glencourse,10.34,0.5,2026-12-07 10:03:28.811,15.0,15.5,19.0
 1582187,Kelani Ganga,Glencourse,10.25,3.6,2026-12-07 11:07:13.716,15.0,15.5,19.0
 1582229,Kelani Ganga,Glencourse,10.34,13.0,2026-12-07 12:06:24.371,15.0,15.5,19.0
+1582370,Kelani Ganga,Glencourse,11.14,0.0,2026-12-07 16:02:07.547,15.0,15.5,19.0
+1582413,Kelani Ganga,Glencourse,11.24,0.0,2026-12-07 17:03:07.683,15.0,15.5,19.0
+1582467,Kelani Ganga,Glencourse,11.45,0.5,2026-12-07 18:05:47.623,15.0,15.5,19.0
+1582493,Kelani Ganga,Glencourse,11.48,0.0,2026-12-07 19:04:45.651,15.0,15.5,19.0
+1582517,Kelani Ganga,Glencourse,11.56,0.0,2026-12-07 20:01:17.688,15.0,15.5,19.0
+1582568,Kelani Ganga,Glencourse,11.6,0.0,2026-12-07 21:04:30.911,15.0,15.5,19.0
+1582592,Kelani Ganga,Glencourse,11.68,0.0,2026-12-07 22:00:43.724,15.0,15.5,19.0
+1582643,Kelani Ganga,Glencourse,11.55,0.0,2026-12-07 23:04:21.491,15.0,15.5,19.0
+1582662,Kelani Ganga,Glencourse,11.48,0.0,2026-12-08 00:01:27.706,15.0,15.5,19.0
+1582710,Kelani Ganga,Glencourse,11.35,0.0,2026-12-08 01:02:17.677,15.0,15.5,19.0
+1582735,Kelani Ganga,Glencourse,11.3,0.0,2026-12-08 02:02:13.265,15.0,15.5,19.0
+1582768,Kelani Ganga,Glencourse,11.25,0.0,2026-12-08 03:00:49.624,15.0,15.5,19.0
