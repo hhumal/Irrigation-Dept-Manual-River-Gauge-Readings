@@ -6396,6 +6396,8 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1582138,Kalu Ganga,Putupaula,0.85,0.0,2026-12-07 10:04:42.793,3.0,4.0,5.0
 1582158,Kalu Ganga,Putupaula,0.88,0.0,2026-12-07 11:01:56.579,3.0,4.0,5.0
 1582206,Kalu Ganga,Putupaula,0.93,0.3,2026-12-07 12:02:44.268,3.0,4.0,5.0
+1582252,Kalu Ganga,Putupaula,0.95,0.0,2026-12-07 13:03:05.186,3.0,4.0,5.0
+1582298,Kalu Ganga,Putupaula,0.96,0.0,2026-12-07 14:05:04.185,3.0,4.0,5.0
 1582348,Kalu Ganga,Putupaula,0.97,0.0,2026-12-07 15:05:47.013,3.0,4.0,5.0
 1582372,Kalu Ganga,Putupaula,0.92,0.0,2026-12-07 16:02:13.507,3.0,4.0,5.0
 1582414,Kalu Ganga,Putupaula,0.86,0.0,2026-12-07 17:03:19.163,3.0,4.0,5.0
@@ -6418,3 +6420,14 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1583182,Kalu Ganga,Putupaula,0.6,1.0,2026-12-08 13:05:29.902,3.0,4.0,5.0
 1583215,Kalu Ganga,Putupaula,0.66,0.4,2026-12-08 14:04:27.877,3.0,4.0,5.0
 1583250,Kalu Ganga,Putupaula,0.7,0.0,2026-12-08 15:03:33.170,3.0,4.0,5.0
+1583348,Kalu Ganga,Putupaula,0.72,0.8,2026-12-08 17:07:47.331,3.0,4.0,5.0
+1583357,Kalu Ganga,Putupaula,0.7,0.5,2026-12-08 18:00:17.535,3.0,4.0,5.0
+1583427,Kalu Ganga,Putupaula,0.67,0.0,2026-12-08 19:07:58.822,3.0,4.0,5.0
+1583470,Kalu Ganga,Putupaula,0.64,0.0,2026-12-08 20:10:40.381,3.0,4.0,5.0
+1583476,Kalu Ganga,Putupaula,0.6,0.0,2026-12-08 21:01:08.951,3.0,4.0,5.0
+1583539,Kalu Ganga,Putupaula,0.55,0.0,2026-12-08 22:07:23.255,3.0,4.0,5.0
+1583578,Kalu Ganga,Putupaula,0.6,0.0,2026-12-08 23:16:52.073,3.0,4.0,5.0
+1583617,Kalu Ganga,Putupaula,0.65,0.0,2026-12-09 00:16:50.577,3.0,4.0,5.0
+1583648,Kalu Ganga,Putupaula,0.7,0.0,2026-12-09 01:40:06.245,3.0,4.0,5.0
+1583724,Kalu Ganga,Putupaula,0.73,0.0,2026-12-09 03:21:35.907,3.0,4.0,5.0
+1583757,Kalu Ganga,Putupaula,0.75,0.0,2026-12-09 04:25:23.033,3.0,4.0,5.0

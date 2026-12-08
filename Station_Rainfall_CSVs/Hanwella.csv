@@ -6998,6 +6998,8 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1582133,Kelani Ganga,Hanwella,2.31,0.0,2026-12-07 10:03:21.809,6.5,7.5,9.5
 1582175,Kelani Ganga,Hanwella,2.27,0.7,2026-12-07 11:04:35.665,6.5,7.5,9.5
 1582223,Kelani Ganga,Hanwella,2.24,16.7,2026-12-07 12:05:20.274,6.5,7.5,9.5
+1582263,Kelani Ganga,Hanwella,2.2,1.2,2026-12-07 13:05:14.395,6.5,7.5,9.5
+1582290,Kelani Ganga,Hanwella,2.19,0.0,2026-12-07 14:03:22.094,6.5,7.5,9.5
 1582340,Kelani Ganga,Hanwella,2.23,0.0,2026-12-07 15:03:20.258,6.5,7.5,9.5
 1582375,Kelani Ganga,Hanwella,2.33,0.0,2026-12-07 16:03:00.238,6.5,7.5,9.5
 1582411,Kelani Ganga,Hanwella,2.46,0.0,2026-12-07 17:02:27.866,6.5,7.5,9.5
@@ -7022,3 +7024,17 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1583168,Kelani Ganga,Hanwella,2.59,0.0,2026-12-08 13:03:10.498,6.5,7.5,9.5
 1583206,Kelani Ganga,Hanwella,2.54,0.0,2026-12-08 14:03:06.504,6.5,7.5,9.5
 1583269,Kelani Ganga,Hanwella,2.49,3.4,2026-12-08 15:06:46.655,6.5,7.5,9.5
+1583334,Kelani Ganga,Hanwella,2.4,2.2,2026-12-08 17:04:56.706,6.5,7.5,9.5
+1583392,Kelani Ganga,Hanwella,2.36,1.2,2026-12-08 18:07:00.974,6.5,7.5,9.5
+1583417,Kelani Ganga,Hanwella,2.34,0.0,2026-12-08 19:04:31.714,6.5,7.5,9.5
+1583463,Kelani Ganga,Hanwella,2.32,1.3,2026-12-08 20:06:06.139,6.5,7.5,9.5
+1583504,Kelani Ganga,Hanwella,2.34,2.5,2026-12-08 21:07:53.825,6.5,7.5,9.5
+1583538,Kelani Ganga,Hanwella,2.37,0.0,2026-12-08 22:07:14.495,6.5,7.5,9.5
+1583573,Kelani Ganga,Hanwella,2.42,0.0,2026-12-08 23:07:07.686,6.5,7.5,9.5
+1583613,Kelani Ganga,Hanwella,2.5,0.0,2026-12-09 00:07:58.521,6.5,7.5,9.5
+1583637,Kelani Ganga,Hanwella,2.58,0.0,2026-12-09 01:04:35.624,6.5,7.5,9.5
+1583676,Kelani Ganga,Hanwella,2.66,0.0,2026-12-09 02:09:48.908,6.5,7.5,9.5
+1583678,Kelani Ganga,Hanwella,2.66,0.0,2026-12-09 02:11:44.057,6.5,7.5,9.5
+1583679,Kelani Ganga,Hanwella,2.66,0.0,2026-12-09 02:11:45.221,6.5,7.5,9.5
+1583702,Kelani Ganga,Hanwella,2.76,0.0,2026-12-09 03:04:41.508,6.5,7.5,9.5
+1583745,Kelani Ganga,Hanwella,2.86,0.0,2026-12-09 04:07:10.668,6.5,7.5,9.5

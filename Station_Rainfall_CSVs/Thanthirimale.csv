@@ -3504,6 +3504,8 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1582118,Malwathu Oya,Thanthirimale,2.0,0.0,2026-12-07 10:01:09.476,5.0,6.8,7.8
 1582153,Malwathu Oya,Thanthirimale,1.99,0.0,2026-12-07 11:00:25.793,5.0,6.8,7.8
 1582204,Malwathu Oya,Thanthirimale,1.97,0.0,2026-12-07 12:02:05.325,5.0,6.8,7.8
+1582237,Malwathu Oya,Thanthirimale,1.95,0.0,2026-12-07 13:00:54.447,5.0,6.8,7.8
+1582276,Malwathu Oya,Thanthirimale,1.93,0.0,2026-12-07 14:01:00.860,5.0,6.8,7.8
 1582366,Malwathu Oya,Thanthirimale,1.86,0.0,2026-12-07 16:01:41.561,5.0,6.8,7.8
 1582403,Malwathu Oya,Thanthirimale,1.83,0.0,2026-12-07 17:01:11.602,5.0,6.8,7.8
 1582443,Malwathu Oya,Thanthirimale,1.81,0.0,2026-12-07 18:01:47.831,5.0,6.8,7.8
@@ -3517,3 +3519,5 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1583203,Malwathu Oya,Thanthirimale,3.83,0.0,2026-12-08 14:02:25.550,5.0,6.8,7.8
 1583239,Malwathu Oya,Thanthirimale,3.92,0.0,2026-12-08 15:00:40.770,5.0,6.8,7.8
 1583280,Malwathu Oya,Thanthirimale,3.99,0.0,2026-12-08 16:00:46.083,5.0,6.8,7.8
+1583344,Malwathu Oya,Thanthirimale,4.05,0.0,2026-12-08 17:06:56.715,5.0,6.8,7.8
+1583356,Malwathu Oya,Thanthirimale,4.11,0.0,2026-12-08 18:00:11.509,5.0,6.8,7.8

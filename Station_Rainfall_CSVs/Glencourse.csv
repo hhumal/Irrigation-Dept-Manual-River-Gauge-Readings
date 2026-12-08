@@ -7037,6 +7037,8 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1582135,Kelani Ganga,Glencourse,10.34,0.5,2026-12-07 10:03:28.811,15.0,15.5,19.0
 1582187,Kelani Ganga,Glencourse,10.25,3.6,2026-12-07 11:07:13.716,15.0,15.5,19.0
 1582229,Kelani Ganga,Glencourse,10.34,13.0,2026-12-07 12:06:24.371,15.0,15.5,19.0
+1582266,Kelani Ganga,Glencourse,10.5,0.0,2026-12-07 13:06:01.617,15.0,15.5,19.0
+1582289,Kelani Ganga,Glencourse,10.73,0.0,2026-12-07 14:03:20.580,15.0,15.5,19.0
 1582370,Kelani Ganga,Glencourse,11.14,0.0,2026-12-07 16:02:07.547,15.0,15.5,19.0
 1582413,Kelani Ganga,Glencourse,11.24,0.0,2026-12-07 17:03:07.683,15.0,15.5,19.0
 1582467,Kelani Ganga,Glencourse,11.45,0.5,2026-12-07 18:05:47.623,15.0,15.5,19.0
@@ -7060,3 +7062,15 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1583225,Kelani Ganga,Glencourse,10.51,0.4,2026-12-08 14:07:51.809,15.0,15.5,19.0
 1583263,Kelani Ganga,Glencourse,10.46,4.5,2026-12-08 15:05:43.162,15.0,15.5,19.0
 1583293,Kelani Ganga,Glencourse,10.44,2.7,2026-12-08 16:04:04.512,15.0,15.5,19.0
+1583349,Kelani Ganga,Glencourse,10.46,1.4,2026-12-08 17:08:12.437,15.0,15.5,19.0
+1583384,Kelani Ganga,Glencourse,10.47,2.1,2026-12-08 18:05:20.177,15.0,15.5,19.0
+1583414,Kelani Ganga,Glencourse,10.55,0.0,2026-12-08 19:04:28.187,15.0,15.5,19.0
+1583456,Kelani Ganga,Glencourse,10.66,2.6,2026-12-08 20:04:24.910,15.0,15.5,19.0
+1583478,Kelani Ganga,Glencourse,10.76,0.0,2026-12-08 21:01:31.176,15.0,15.5,19.0
+1583535,Kelani Ganga,Glencourse,10.89,0.0,2026-12-08 22:05:39.520,15.0,15.5,19.0
+1583556,Kelani Ganga,Glencourse,11.0,0.0,2026-12-08 23:02:47.552,15.0,15.5,19.0
+1583581,Kelani Ganga,Glencourse,11.05,0.0,2026-12-09 00:01:00.429,15.0,15.5,19.0
+1583623,Kelani Ganga,Glencourse,11.25,0.0,2026-12-09 01:01:07.086,15.0,15.5,19.0
+1583651,Kelani Ganga,Glencourse,11.3,0.0,2026-12-09 02:00:21.160,15.0,15.5,19.0
+1583703,Kelani Ganga,Glencourse,11.37,2.0,2026-12-09 03:04:46.256,15.0,15.5,19.0
+1583726,Kelani Ganga,Glencourse,11.37,0.0,2026-12-09 04:01:07.511,15.0,15.5,19.0

@@ -6952,6 +6952,8 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1582126,Kelani Ganga,Kithulgala,1.93,0.0,2026-12-07 10:02:27.286,3.0,4.0,6.0
 1582159,Kelani Ganga,Kithulgala,1.71,0.0,2026-12-07 11:02:05.280,3.0,4.0,6.0
 1582215,Kelani Ganga,Kithulgala,1.7,1.5,2026-12-07 12:04:07.731,3.0,4.0,6.0
+1582256,Kelani Ganga,Kithulgala,1.89,2.2,2026-12-07 13:03:42.395,3.0,4.0,6.0
+1582294,Kelani Ganga,Kithulgala,2.15,1.0,2026-12-07 14:04:24.979,3.0,4.0,6.0
 1582338,Kelani Ganga,Kithulgala,2.07,0.5,2026-12-07 15:02:51.425,3.0,4.0,6.0
 1582373,Kelani Ganga,Kithulgala,2.05,0.0,2026-12-07 16:02:26.228,3.0,4.0,6.0
 1582425,Kelani Ganga,Kithulgala,2.18,0.5,2026-12-07 17:06:00.609,3.0,4.0,6.0
@@ -6976,3 +6978,16 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1583214,Kelani Ganga,Kithulgala,1.8,4.0,2026-12-08 14:04:22.584,3.0,4.0,6.0
 1583260,Kelani Ganga,Kithulgala,1.8,1.7,2026-12-08 15:05:24.667,3.0,4.0,6.0
 1583292,Kelani Ganga,Kithulgala,1.8,3.0,2026-12-08 16:04:00.921,3.0,4.0,6.0
+1583341,Kelani Ganga,Kithulgala,1.93,4.7,2026-12-08 17:06:35.438,3.0,4.0,6.0
+1583358,Kelani Ganga,Kithulgala,1.0,0.5,2026-12-08 18:00:21.145,3.0,4.0,6.0
+1583368,Kelani Ganga,Kithulgala,1.9,0.5,2026-12-08 18:02:21.114,3.0,4.0,6.0
+1583419,Kelani Ganga,Kithulgala,1.92,0.0,2026-12-08 19:04:48.531,3.0,4.0,6.0
+1583451,Kelani Ganga,Kithulgala,1.92,3.2,2026-12-08 20:03:46.014,3.0,4.0,6.0
+1583492,Kelani Ganga,Kithulgala,2.02,0.0,2026-12-08 21:04:16.780,3.0,4.0,6.0
+1583520,Kelani Ganga,Kithulgala,2.02,0.0,2026-12-08 22:02:29.250,3.0,4.0,6.0
+1583558,Kelani Ganga,Kithulgala,1.96,0.0,2026-12-08 23:03:38.923,3.0,4.0,6.0
+1583591,Kelani Ganga,Kithulgala,1.95,0.0,2026-12-09 00:03:19.533,3.0,4.0,6.0
+1583633,Kelani Ganga,Kithulgala,1.9,0.0,2026-12-09 01:03:29.867,3.0,4.0,6.0
+1583669,Kelani Ganga,Kithulgala,1.86,2.5,2026-12-09 02:06:57.492,3.0,4.0,6.0
+1583690,Kelani Ganga,Kithulgala,1.85,0.0,2026-12-09 03:02:53.964,3.0,4.0,6.0
+1583737,Kelani Ganga,Kithulgala,1.86,0.0,2026-12-09 04:03:35.985,3.0,4.0,6.0

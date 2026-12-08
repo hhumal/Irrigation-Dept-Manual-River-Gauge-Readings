@@ -6965,6 +6965,8 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1582134,Mahaweli Ganga,Thaldena,1.46,0.6,2026-12-07 10:03:26.424,3.0,4.0,5.0
 1582156,Mahaweli Ganga,Thaldena,1.39,0.3,2026-12-07 11:01:46.837,3.0,4.0,5.0
 1582208,Mahaweli Ganga,Thaldena,1.35,1.1,2026-12-07 12:03:02.784,3.0,4.0,5.0
+1582253,Mahaweli Ganga,Thaldena,1.32,0.6,2026-12-07 13:03:11.436,3.0,4.0,5.0
+1582295,Mahaweli Ganga,Thaldena,1.36,0.7,2026-12-07 14:04:31.629,3.0,4.0,5.0
 1582371,Mahaweli Ganga,Thaldena,1.5,0.5,2026-12-07 16:02:12.707,3.0,4.0,5.0
 1582407,Mahaweli Ganga,Thaldena,1.46,0.6,2026-12-07 17:01:34.864,3.0,4.0,5.0
 1582441,Mahaweli Ganga,Thaldena,1.39,1.4,2026-12-07 18:01:37.396,3.0,4.0,5.0
@@ -6988,3 +6990,15 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1583185,Mahaweli Ganga,Thaldena,1.54,2.2,2026-12-08 13:05:46.939,3.0,4.0,5.0
 1583209,Mahaweli Ganga,Thaldena,1.64,1.0,2026-12-08 14:03:46.412,3.0,4.0,5.0
 1583255,Mahaweli Ganga,Thaldena,1.68,8.8,2026-12-08 15:04:41.886,3.0,4.0,5.0
+1583333,Mahaweli Ganga,Thaldena,2.16,0.7,2026-12-08 17:04:55.806,3.0,4.0,5.0
+1583382,Mahaweli Ganga,Thaldena,2.56,5.2,2026-12-08 18:05:01.113,3.0,4.0,5.0
+1583433,Mahaweli Ganga,Thaldena,2.55,0.7,2026-12-08 19:15:03.750,3.0,4.0,5.0
+1583460,Mahaweli Ganga,Thaldena,3.1,15.3,2026-12-08 20:04:52.898,3.0,4.0,5.0
+1583490,Mahaweli Ganga,Thaldena,2.98,1.9,2026-12-08 21:03:44.619,3.0,4.0,5.0
+1583513,Mahaweli Ganga,Thaldena,2.5,1.4,2026-12-08 22:01:33.023,3.0,4.0,5.0
+1583557,Mahaweli Ganga,Thaldena,2.19,3.2,2026-12-08 23:02:49.450,3.0,4.0,5.0
+1583596,Mahaweli Ganga,Thaldena,1.98,1.5,2026-12-09 00:04:07.254,3.0,4.0,5.0
+1583631,Mahaweli Ganga,Thaldena,1.9,4.2,2026-12-09 01:03:15.721,3.0,4.0,5.0
+1583656,Mahaweli Ganga,Thaldena,1.84,5.6,2026-12-09 02:02:05.403,3.0,4.0,5.0
+1583711,Mahaweli Ganga,Thaldena,2.06,4.2,2026-12-09 03:06:23.699,3.0,4.0,5.0
+1583733,Mahaweli Ganga,Thaldena,2.08,2.4,2026-12-09 04:02:39.029,3.0,4.0,5.0
