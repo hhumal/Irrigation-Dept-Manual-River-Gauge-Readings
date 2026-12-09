@@ -7039,6 +7039,7 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1582229,Kelani Ganga,Glencourse,10.34,13.0,2026-12-07 12:06:24.371,15.0,15.5,19.0
 1582266,Kelani Ganga,Glencourse,10.5,0.0,2026-12-07 13:06:01.617,15.0,15.5,19.0
 1582289,Kelani Ganga,Glencourse,10.73,0.0,2026-12-07 14:03:20.580,15.0,15.5,19.0
+1582336,Kelani Ganga,Glencourse,10.96,0.0,2026-12-07 15:02:34.202,15.0,15.5,19.0
 1582370,Kelani Ganga,Glencourse,11.14,0.0,2026-12-07 16:02:07.547,15.0,15.5,19.0
 1582413,Kelani Ganga,Glencourse,11.24,0.0,2026-12-07 17:03:07.683,15.0,15.5,19.0
 1582467,Kelani Ganga,Glencourse,11.45,0.5,2026-12-07 18:05:47.623,15.0,15.5,19.0
@@ -7074,3 +7075,13 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1583651,Kelani Ganga,Glencourse,11.3,0.0,2026-12-09 02:00:21.160,15.0,15.5,19.0
 1583703,Kelani Ganga,Glencourse,11.37,2.0,2026-12-09 03:04:46.256,15.0,15.5,19.0
 1583726,Kelani Ganga,Glencourse,11.37,0.0,2026-12-09 04:01:07.511,15.0,15.5,19.0
+1583811,Kelani Ganga,Glencourse,11.31,1.7,2026-12-09 06:02:57.078,15.0,15.5,19.0
+1583869,Kelani Ganga,Glencourse,11.24,0.5,2026-12-09 07:07:37.790,15.0,15.5,19.0
+1583899,Kelani Ganga,Glencourse,11.18,0.0,2026-12-09 08:04:22.897,15.0,15.5,19.0
+1583931,Kelani Ganga,Glencourse,11.1,0.0,2026-12-09 09:02:17.305,15.0,15.5,19.0
+1583986,Kelani Ganga,Glencourse,11.05,0.0,2026-12-09 10:05:14.467,15.0,15.5,19.0
+1584030,Kelani Ganga,Glencourse,11.02,2.5,2026-12-09 11:05:56.664,15.0,15.5,19.0
+1584072,Kelani Ganga,Glencourse,10.96,0.0,2026-12-09 12:07:06.787,15.0,15.5,19.0
+1584103,Kelani Ganga,Glencourse,10.95,0.0,2026-12-09 13:03:47.761,15.0,15.5,19.0
+1584136,Kelani Ganga,Glencourse,10.93,0.0,2026-12-09 14:02:52.877,15.0,15.5,19.0
+1584188,Kelani Ganga,Glencourse,10.86,0.0,2026-12-09 15:04:27.529,15.0,15.5,19.0
