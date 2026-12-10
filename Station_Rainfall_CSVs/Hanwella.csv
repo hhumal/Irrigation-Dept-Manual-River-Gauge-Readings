@@ -7013,6 +7013,7 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1582698,Kelani Ganga,Hanwella,3.21,0.0,2026-12-08 00:59:45.018,6.5,7.5,9.5
 1582737,Kelani Ganga,Hanwella,3.23,0.0,2026-12-08 02:02:36.132,6.5,7.5,9.5
 1582781,Kelani Ganga,Hanwella,3.2,0.0,2026-12-08 03:04:08.278,6.5,7.5,9.5
+1582811,Kelani Ganga,Hanwella,3.2,0.5,2026-12-08 04:02:32.509,6.5,7.5,9.5
 1582873,Kelani Ganga,Hanwella,3.16,0.0,2026-12-08 05:20:43.930,6.5,7.5,9.5
 1582884,Kelani Ganga,Hanwella,3.08,0.0,2026-12-08 06:02:16.198,6.5,7.5,9.5
 1582926,Kelani Ganga,Hanwella,2.97,0.0,2026-12-08 07:03:05.775,6.5,7.5,9.5
@@ -7024,6 +7025,7 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1583168,Kelani Ganga,Hanwella,2.59,0.0,2026-12-08 13:03:10.498,6.5,7.5,9.5
 1583206,Kelani Ganga,Hanwella,2.54,0.0,2026-12-08 14:03:06.504,6.5,7.5,9.5
 1583269,Kelani Ganga,Hanwella,2.49,3.4,2026-12-08 15:06:46.655,6.5,7.5,9.5
+1583299,Kelani Ganga,Hanwella,2.44,2.0,2026-12-08 16:06:27.951,6.5,7.5,9.5
 1583334,Kelani Ganga,Hanwella,2.4,2.2,2026-12-08 17:04:56.706,6.5,7.5,9.5
 1583392,Kelani Ganga,Hanwella,2.36,1.2,2026-12-08 18:07:00.974,6.5,7.5,9.5
 1583417,Kelani Ganga,Hanwella,2.34,0.0,2026-12-08 19:04:31.714,6.5,7.5,9.5
@@ -7050,3 +7052,14 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1584137,Kelani Ganga,Hanwella,2.81,0.0,2026-12-09 14:03:00.582,6.5,7.5,9.5
 1584176,Kelani Ganga,Hanwella,2.77,0.0,2026-12-09 15:02:28.117,6.5,7.5,9.5
 1584211,Kelani Ganga,Hanwella,2.75,0.0,2026-12-09 16:02:36.344,6.5,7.5,9.5
+1584409,Kelani Ganga,Hanwella,2.55,0.0,2026-12-09 21:04:51.891,6.5,7.5,9.5
+1584437,Kelani Ganga,Hanwella,2.5,0.0,2026-12-09 22:02:09.291,6.5,7.5,9.5
+1584474,Kelani Ganga,Hanwella,2.46,0.0,2026-12-09 23:02:10.793,6.5,7.5,9.5
+1584521,Kelani Ganga,Hanwella,2.42,0.0,2026-12-10 00:05:56.850,6.5,7.5,9.5
+1584556,Kelani Ganga,Hanwella,2.38,0.0,2026-12-10 01:06:35.504,6.5,7.5,9.5
+1584619,Kelani Ganga,Hanwella,2.31,0.0,2026-12-10 03:06:44.919,6.5,7.5,9.5
+1584648,Kelani Ganga,Hanwella,2.36,0.0,2026-12-10 04:03:18.928,6.5,7.5,9.5
+1584675,Kelani Ganga,Hanwella,2.4,0.0,2026-12-10 05:02:09.411,6.5,7.5,9.5
+1584713,Kelani Ganga,Hanwella,2.38,0.0,2026-12-10 06:02:10.694,6.5,7.5,9.5
+1584755,Kelani Ganga,Hanwella,2.34,0.0,2026-12-10 07:04:24.881,6.5,7.5,9.5
+1584789,Kelani Ganga,Hanwella,2.31,0.0,2026-12-10 08:03:13.091,6.5,7.5,9.5

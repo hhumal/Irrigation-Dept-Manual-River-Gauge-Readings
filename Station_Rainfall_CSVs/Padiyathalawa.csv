@@ -6419,6 +6419,7 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1582719,Maduru Oya,Padiyathalawa,1.6,0.0,2026-12-08 01:03:51.054,4.0,4.5,6.0
 1582748,Maduru Oya,Padiyathalawa,1.6,0.0,2026-12-08 02:04:20.185,4.0,4.5,6.0
 1582771,Maduru Oya,Padiyathalawa,1.95,7.5,2026-12-08 03:01:26.559,4.0,4.5,6.0
+1582820,Maduru Oya,Padiyathalawa,1.6,0.0,2026-12-08 04:04:49.108,4.0,4.5,6.0
 1582856,Maduru Oya,Padiyathalawa,1.6,0.0,2026-12-08 05:05:19.731,4.0,4.5,6.0
 1582910,Maduru Oya,Padiyathalawa,2.0,4.2,2026-12-08 06:08:20.103,4.0,4.5,6.0
 1582940,Maduru Oya,Padiyathalawa,2.3,15.3,2026-12-08 07:05:58.526,4.0,4.5,6.0
@@ -6430,6 +6431,7 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1583169,Maduru Oya,Padiyathalawa,2.28,3.5,2026-12-08 13:03:11.342,4.0,4.5,6.0
 1583223,Maduru Oya,Padiyathalawa,3.0,5.0,2026-12-08 14:07:33.558,4.0,4.5,6.0
 1583246,Maduru Oya,Padiyathalawa,4.22,12.8,2026-12-08 15:03:19.964,4.0,4.5,6.0
+1583301,Maduru Oya,Padiyathalawa,3.83,1.1,2026-12-08 16:07:06.238,4.0,4.5,6.0
 1583372,Maduru Oya,Padiyathalawa,3.9,11.6,2026-12-08 18:02:32.006,4.0,4.5,6.0
 1583373,Maduru Oya,Padiyathalawa,4.1,19.4,2026-12-08 18:02:33.565,4.0,4.5,6.0
 1583416,Maduru Oya,Padiyathalawa,3.75,1.3,2026-12-08 19:04:30.891,4.0,4.5,6.0
@@ -6454,3 +6456,13 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1584156,Maduru Oya,Padiyathalawa,5.5,1.9,2026-12-09 14:08:56.094,4.0,4.5,6.0
 1584185,Maduru Oya,Padiyathalawa,4.9,0.0,2026-12-09 15:04:05.373,4.0,4.5,6.0
 1584200,Maduru Oya,Padiyathalawa,4.25,0.0,2026-12-09 15:59:52.745,4.0,4.5,6.0
+1584424,Maduru Oya,Padiyathalawa,2.35,0.0,2026-12-09 21:13:22.050,4.0,4.5,6.0
+1584441,Maduru Oya,Padiyathalawa,2.3,0.0,2026-12-09 22:02:42.796,4.0,4.5,6.0
+1584478,Maduru Oya,Padiyathalawa,2.1,0.0,2026-12-09 23:02:57.723,4.0,4.5,6.0
+1584519,Maduru Oya,Padiyathalawa,2.05,0.0,2026-12-10 00:05:29.646,4.0,4.5,6.0
+1584538,Maduru Oya,Padiyathalawa,2.05,0.0,2026-12-10 01:01:14.258,4.0,4.5,6.0
+1584568,Maduru Oya,Padiyathalawa,2.0,0.0,2026-12-10 02:01:11.731,4.0,4.5,6.0
+1584598,Maduru Oya,Padiyathalawa,2.0,0.0,2026-12-10 03:01:15.731,4.0,4.5,6.0
+1584701,Maduru Oya,Padiyathalawa,1.9,0.0,2026-12-10 05:19:28.461,4.0,4.5,6.0
+1584726,Maduru Oya,Padiyathalawa,1.89,0.0,2026-12-10 06:04:17.084,4.0,4.5,6.0
+1584780,Maduru Oya,Padiyathalawa,1.8,0.0,2026-12-10 08:01:44.864,4.0,4.5,6.0

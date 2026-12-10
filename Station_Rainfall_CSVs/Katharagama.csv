@@ -7047,6 +7047,9 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1582689,Menik Ganga,Katharagama,0.54,2.9,2026-12-08 00:07:36.046,4.0,4.6,6.5
 1582712,Menik Ganga,Katharagama,0.54,0.5,2026-12-08 01:03:03.130,4.0,4.6,6.5
 1582746,Menik Ganga,Katharagama,0.54,0.4,2026-12-08 02:03:58.912,4.0,4.6,6.5
+1582789,Menik Ganga,Katharagama,0.52,0.0,2026-12-08 03:06:57.961,4.0,4.6,6.5
+1582818,Menik Ganga,Katharagama,0.52,0.4,2026-12-08 04:03:57.614,4.0,4.6,6.5
+1582850,Menik Ganga,Katharagama,0.52,1.4,2026-12-08 05:03:34.164,4.0,4.6,6.5
 1582897,Menik Ganga,Katharagama,0.52,7.8,2026-12-08 06:04:18.835,4.0,4.6,6.5
 1582948,Menik Ganga,Katharagama,0.51,0.8,2026-12-08 07:08:24.282,4.0,4.6,6.5
 1582992,Menik Ganga,Katharagama,0.56,13.9,2026-12-08 08:08:34.553,4.0,4.6,6.5
@@ -7082,3 +7085,15 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1584139,Menik Ganga,Katharagama,1.82,0.0,2026-12-09 14:03:13.000,4.0,4.6,6.5
 1584193,Menik Ganga,Katharagama,1.94,3.7,2026-12-09 15:07:13.191,4.0,4.6,6.5
 1584212,Menik Ganga,Katharagama,2.04,2.6,2026-12-09 16:02:43.111,4.0,4.6,6.5
+1584377,Menik Ganga,Katharagama,2.04,1.2,2026-12-09 20:04:46.407,4.0,4.6,6.5
+1584408,Menik Ganga,Katharagama,2.01,0.5,2026-12-09 21:04:39.411,4.0,4.6,6.5
+1584457,Menik Ganga,Katharagama,1.98,0.5,2026-12-09 22:06:59.896,4.0,4.6,6.5
+1584529,Menik Ganga,Katharagama,1.9,0.0,2026-12-10 00:09:06.454,4.0,4.6,6.5
+1584561,Menik Ganga,Katharagama,1.9,0.0,2026-12-10 01:12:58.978,4.0,4.6,6.5
+1584589,Menik Ganga,Katharagama,1.9,0.0,2026-12-10 02:06:00.706,4.0,4.6,6.5
+1584617,Menik Ganga,Katharagama,1.9,0.0,2026-12-10 03:05:33.134,4.0,4.6,6.5
+1584664,Menik Ganga,Katharagama,1.9,0.0,2026-12-10 04:18:21.269,4.0,4.6,6.5
+1584697,Menik Ganga,Katharagama,1.9,0.0,2026-12-10 05:09:44.341,4.0,4.6,6.5
+1584724,Menik Ganga,Katharagama,1.9,0.0,2026-12-10 06:03:57.716,4.0,4.6,6.5
+1584759,Menik Ganga,Katharagama,1.88,0.0,2026-12-10 07:05:53.337,4.0,4.6,6.5
+1584788,Menik Ganga,Katharagama,1.88,0.0,2026-12-10 08:03:07.576,4.0,4.6,6.5
