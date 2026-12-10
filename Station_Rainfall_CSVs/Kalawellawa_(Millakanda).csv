@@ -6448,6 +6448,7 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1583657,Kalu Ganga,Kalawellawa (Millakanda),2.9,0.0,2026-12-09 02:02:27.105,5.0,6.5,8.0
 1583721,Kalu Ganga,Kalawellawa (Millakanda),2.92,0.0,2026-12-09 03:11:37.743,5.0,6.5,8.0
 1583725,Kalu Ganga,Kalawellawa (Millakanda),2.93,0.0,2026-12-09 04:01:01.058,5.0,6.5,8.0
+1583769,Kalu Ganga,Kalawellawa (Millakanda),2.94,0.0,2026-12-09 05:02:28.935,5.0,6.5,8.0
 1583824,Kalu Ganga,Kalawellawa (Millakanda),2.95,0.75,2026-12-09 06:05:56.582,5.0,6.5,8.0
 1583853,Kalu Ganga,Kalawellawa (Millakanda),2.85,0.0,2026-12-09 07:02:55.023,5.0,6.5,8.0
 1583889,Kalu Ganga,Kalawellawa (Millakanda),2.75,0.0,2026-12-09 08:02:56.952,5.0,6.5,8.0
@@ -6471,3 +6472,13 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1584712,Kalu Ganga,Kalawellawa (Millakanda),2.78,0.0,2026-12-10 06:01:54.008,5.0,6.5,8.0
 1584762,Kalu Ganga,Kalawellawa (Millakanda),2.65,0.0,2026-12-10 07:06:53.529,5.0,6.5,8.0
 1584808,Kalu Ganga,Kalawellawa (Millakanda),2.56,0.0,2026-12-10 08:10:13.501,5.0,6.5,8.0
+1585041,Kalu Ganga,Kalawellawa (Millakanda),2.34,0.0,2026-12-10 14:05:54.044,5.0,6.5,8.0
+1585061,Kalu Ganga,Kalawellawa (Millakanda),2.32,0.0,2026-12-10 15:02:12.679,5.0,6.5,8.0
+1585115,Kalu Ganga,Kalawellawa (Millakanda),2.3,0.5,2026-12-10 16:05:15.820,5.0,6.5,8.0
+1585156,Kalu Ganga,Kalawellawa (Millakanda),2.28,0.0,2026-12-10 17:09:34.285,5.0,6.5,8.0
+1585178,Kalu Ganga,Kalawellawa (Millakanda),2.26,0.0,2026-12-10 18:02:08.591,5.0,6.5,8.0
+1585226,Kalu Ganga,Kalawellawa (Millakanda),2.24,0.0,2026-12-10 19:05:17.220,5.0,6.5,8.0
+1585273,Kalu Ganga,Kalawellawa (Millakanda),2.21,0.0,2026-12-10 20:12:07.664,5.0,6.5,8.0
+1585313,Kalu Ganga,Kalawellawa (Millakanda),2.18,0.0,2026-12-10 21:07:37.584,5.0,6.5,8.0
+1585354,Kalu Ganga,Kalawellawa (Millakanda),2.16,0.0,2026-12-10 22:23:46.452,5.0,6.5,8.0
+1585422,Kalu Ganga,Kalawellawa (Millakanda),2.16,0.0,2026-12-11 00:13:50.256,5.0,6.5,8.0

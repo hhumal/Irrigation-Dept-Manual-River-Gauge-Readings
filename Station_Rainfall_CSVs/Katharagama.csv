@@ -7074,6 +7074,7 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1583673,Menik Ganga,Katharagama,1.85,0.5,2026-12-09 02:09:03.206,4.0,4.6,6.5
 1583704,Menik Ganga,Katharagama,1.85,0.0,2026-12-09 03:05:01.622,4.0,4.6,6.5
 1583743,Menik Ganga,Katharagama,1.83,0.0,2026-12-09 04:06:30.934,4.0,4.6,6.5
+1583770,Menik Ganga,Katharagama,1.8,0.0,2026-12-09 05:02:36.795,4.0,4.6,6.5
 1583827,Menik Ganga,Katharagama,1.75,0.0,2026-12-09 06:06:38.297,4.0,4.6,6.5
 1583873,Menik Ganga,Katharagama,1.69,0.0,2026-12-09 07:13:58.094,4.0,4.6,6.5
 1583908,Menik Ganga,Katharagama,1.6,0.0,2026-12-09 08:07:20.242,4.0,4.6,6.5
@@ -7097,3 +7098,15 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1584724,Menik Ganga,Katharagama,1.9,0.0,2026-12-10 06:03:57.716,4.0,4.6,6.5
 1584759,Menik Ganga,Katharagama,1.88,0.0,2026-12-10 07:05:53.337,4.0,4.6,6.5
 1584788,Menik Ganga,Katharagama,1.88,0.0,2026-12-10 08:03:07.576,4.0,4.6,6.5
+1585029,Menik Ganga,Katharagama,1.86,0.0,2026-12-10 14:04:00.709,4.0,4.6,6.5
+1585080,Menik Ganga,Katharagama,1.76,0.7,2026-12-10 15:06:19.505,4.0,4.6,6.5
+1585100,Menik Ganga,Katharagama,1.59,0.0,2026-12-10 16:02:10.797,4.0,4.6,6.5
+1585149,Menik Ganga,Katharagama,1.54,0.0,2026-12-10 17:05:27.270,4.0,4.6,6.5
+1585195,Menik Ganga,Katharagama,1.53,0.0,2026-12-10 18:04:57.507,4.0,4.6,6.5
+1585235,Menik Ganga,Katharagama,1.52,0.0,2026-12-10 19:09:40.228,4.0,4.6,6.5
+1585263,Menik Ganga,Katharagama,1.52,0.0,2026-12-10 20:06:24.902,4.0,4.6,6.5
+1585311,Menik Ganga,Katharagama,1.51,0.0,2026-12-10 21:06:56.790,4.0,4.6,6.5
+1585334,Menik Ganga,Katharagama,1.51,0.0,2026-12-10 22:02:41.831,4.0,4.6,6.5
+1585365,Menik Ganga,Katharagama,1.51,0.0,2026-12-10 23:02:19.236,4.0,4.6,6.5
+1585379,Menik Ganga,Katharagama,1.51,0.0,2026-12-10 23:05:59.306,4.0,4.6,6.5
+1585409,Menik Ganga,Katharagama,1.51,0.0,2026-12-11 00:03:36.047,4.0,4.6,6.5
