@@ -7016,6 +7016,10 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1584122,Mahaweli Ganga,Thaldena,2.06,0.8,2026-12-09 14:01:11.739,3.0,4.0,5.0
 1584166,Mahaweli Ganga,Thaldena,2.1,0.3,2026-12-09 15:01:23.383,3.0,4.0,5.0
 1584210,Mahaweli Ganga,Thaldena,2.05,0.1,2026-12-09 16:02:30.573,3.0,4.0,5.0
+1584252,Mahaweli Ganga,Thaldena,2.12,0.3,2026-12-09 17:02:44.146,3.0,4.0,5.0
+1584281,Mahaweli Ganga,Thaldena,1.95,0.7,2026-12-09 18:00:28.626,3.0,4.0,5.0
+1584338,Mahaweli Ganga,Thaldena,1.88,4.1,2026-12-09 19:03:28.274,3.0,4.0,5.0
+1584366,Mahaweli Ganga,Thaldena,1.79,1.0,2026-12-09 20:02:13.716,3.0,4.0,5.0
 1584404,Mahaweli Ganga,Thaldena,1.72,2.0,2026-12-09 21:03:02.834,3.0,4.0,5.0
 1584445,Mahaweli Ganga,Thaldena,1.68,2.8,2026-12-09 22:03:19.162,3.0,4.0,5.0
 1584489,Mahaweli Ganga,Thaldena,1.63,1.5,2026-12-09 23:05:00.812,3.0,4.0,5.0
@@ -7039,3 +7043,14 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1585350,Mahaweli Ganga,Thaldena,1.22,0.0,2026-12-10 22:10:00.681,3.0,4.0,5.0
 1585388,Mahaweli Ganga,Thaldena,1.21,0.0,2026-12-10 23:31:24.720,3.0,4.0,5.0
 1585407,Mahaweli Ganga,Thaldena,1.2,0.0,2026-12-11 00:03:11.133,3.0,4.0,5.0
+1585587,Mahaweli Ganga,Thaldena,1.15,0.0,2026-12-11 05:06:59.860,3.0,4.0,5.0
+1585602,Mahaweli Ganga,Thaldena,1.14,0.8,2026-12-11 06:01:15.688,3.0,4.0,5.0
+1585670,Mahaweli Ganga,Thaldena,1.12,0.0,2026-12-11 07:09:12.147,3.0,4.0,5.0
+1585696,Mahaweli Ganga,Thaldena,1.12,0.0,2026-12-11 08:03:03.523,3.0,4.0,5.0
+1585736,Mahaweli Ganga,Thaldena,1.12,0.0,2026-12-11 09:03:11.184,3.0,4.0,5.0
+1585779,Mahaweli Ganga,Thaldena,1.1,0.0,2026-12-11 10:04:51.340,3.0,4.0,5.0
+1585821,Mahaweli Ganga,Thaldena,1.09,0.0,2026-12-11 11:06:00.193,3.0,4.0,5.0
+1585851,Mahaweli Ganga,Thaldena,1.08,0.0,2026-12-11 12:02:34.975,3.0,4.0,5.0
+1585895,Mahaweli Ganga,Thaldena,1.08,0.0,2026-12-11 13:03:15.558,3.0,4.0,5.0
+1585919,Mahaweli Ganga,Thaldena,1.07,0.2,2026-12-11 14:01:21.725,3.0,4.0,5.0
+1585977,Mahaweli Ganga,Thaldena,1.07,0.0,2026-12-11 15:03:49.615,3.0,4.0,5.0

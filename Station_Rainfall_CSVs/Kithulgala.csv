@@ -7005,6 +7005,10 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1584128,Kelani Ganga,Kithulgala,1.48,0.0,2026-12-09 14:01:43.035,3.0,4.0,6.0
 1584172,Kelani Ganga,Kithulgala,1.6,0.0,2026-12-09 15:01:59.575,3.0,4.0,6.0
 1584206,Kelani Ganga,Kithulgala,1.82,0.0,2026-12-09 16:01:59.628,3.0,4.0,6.0
+1584246,Kelani Ganga,Kithulgala,1.92,0.0,2026-12-09 17:01:58.703,3.0,4.0,6.0
+1584310,Kelani Ganga,Kithulgala,1.86,0.0,2026-12-09 18:06:42.971,3.0,4.0,6.0
+1584334,Kelani Ganga,Kithulgala,2.05,0.0,2026-12-09 19:02:52.526,3.0,4.0,6.0
+1584364,Kelani Ganga,Kithulgala,1.85,0.0,2026-12-09 20:02:04.128,3.0,4.0,6.0
 1584394,Kelani Ganga,Kithulgala,1.82,0.0,2026-12-09 21:01:25.794,3.0,4.0,6.0
 1584435,Kelani Ganga,Kithulgala,1.65,0.0,2026-12-09 22:01:38.283,3.0,4.0,6.0
 1584476,Kelani Ganga,Kithulgala,1.7,0.0,2026-12-09 23:02:37.680,3.0,4.0,6.0
@@ -7027,3 +7031,14 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1585328,Kelani Ganga,Kithulgala,1.6,0.0,2026-12-10 22:01:48.067,3.0,4.0,6.0
 1585366,Kelani Ganga,Kithulgala,1.65,0.0,2026-12-10 23:02:29.729,3.0,4.0,6.0
 1585402,Kelani Ganga,Kithulgala,1.7,0.0,2026-12-11 00:02:32.491,3.0,4.0,6.0
+1585597,Kelani Ganga,Kithulgala,1.65,0.0,2026-12-11 05:31:53.731,3.0,4.0,6.0
+1585600,Kelani Ganga,Kithulgala,1.65,0.0,2026-12-11 06:00:09.218,3.0,4.0,6.0
+1585651,Kelani Ganga,Kithulgala,1.63,0.0,2026-12-11 07:03:00.605,3.0,4.0,6.0
+1585688,Kelani Ganga,Kithulgala,1.66,0.0,2026-12-11 08:02:17.633,3.0,4.0,6.0
+1585737,Kelani Ganga,Kithulgala,1.58,0.0,2026-12-11 09:03:12.294,3.0,4.0,6.0
+1585786,Kelani Ganga,Kithulgala,1.69,0.0,2026-12-11 10:06:03.491,3.0,4.0,6.0
+1585803,Kelani Ganga,Kithulgala,1.65,0.0,2026-12-11 11:02:09.901,3.0,4.0,6.0
+1585870,Kelani Ganga,Kithulgala,1.45,0.0,2026-12-11 12:05:50.861,3.0,4.0,6.0
+1585901,Kelani Ganga,Kithulgala,1.46,0.0,2026-12-11 13:05:21.071,3.0,4.0,6.0
+1585937,Kelani Ganga,Kithulgala,1.65,0.0,2026-12-11 14:03:56.759,3.0,4.0,6.0
+1585980,Kelani Ganga,Kithulgala,1.71,0.0,2026-12-11 15:04:17.297,3.0,4.0,6.0
