@@ -6470,6 +6470,11 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1584701,Maduru Oya,Padiyathalawa,1.9,0.0,2026-12-10 05:19:28.461,4.0,4.5,6.0
 1584726,Maduru Oya,Padiyathalawa,1.89,0.0,2026-12-10 06:04:17.084,4.0,4.5,6.0
 1584780,Maduru Oya,Padiyathalawa,1.8,0.0,2026-12-10 08:01:44.864,4.0,4.5,6.0
+1584849,Maduru Oya,Padiyathalawa,1.75,0.0,2026-12-10 09:08:05.850,4.0,4.5,6.0
+1584879,Maduru Oya,Padiyathalawa,1.69,0.0,2026-12-10 10:04:36.455,4.0,4.5,6.0
+1584904,Maduru Oya,Padiyathalawa,1.65,0.0,2026-12-10 11:02:27.477,4.0,4.5,6.0
+1584954,Maduru Oya,Padiyathalawa,1.62,0.0,2026-12-10 12:03:11.292,4.0,4.5,6.0
+1584983,Maduru Oya,Padiyathalawa,1.6,0.0,2026-12-10 13:03:16.847,4.0,4.5,6.0
 1585033,Maduru Oya,Padiyathalawa,1.55,0.0,2026-12-10 14:04:52.958,4.0,4.5,6.0
 1585036,Maduru Oya,Padiyathalawa,1.55,0.0,2026-12-10 14:05:02.755,4.0,4.5,6.0
 1585082,Maduru Oya,Padiyathalawa,1.5,0.0,2026-12-10 15:07:45.362,4.0,4.5,6.0
@@ -6492,3 +6497,13 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1585888,Maduru Oya,Padiyathalawa,1.38,0.0,2026-12-11 13:02:29.757,4.0,4.5,6.0
 1585940,Maduru Oya,Padiyathalawa,1.38,0.0,2026-12-11 14:04:20.101,4.0,4.5,6.0
 1585981,Maduru Oya,Padiyathalawa,1.38,0.0,2026-12-11 15:04:47.883,4.0,4.5,6.0
+1586347,Maduru Oya,Padiyathalawa,1.16,0.0,2026-12-12 00:38:16.953,4.0,4.5,6.0
+1586397,Maduru Oya,Padiyathalawa,1.16,0.0,2026-12-12 02:04:29.824,4.0,4.5,6.0
+1586419,Maduru Oya,Padiyathalawa,1.16,0.0,2026-12-12 03:01:49.711,4.0,4.5,6.0
+1586461,Maduru Oya,Padiyathalawa,1.16,0.0,2026-12-12 04:01:15.010,4.0,4.5,6.0
+1586560,Maduru Oya,Padiyathalawa,1.16,0.2,2026-12-12 06:16:01.397,4.0,4.5,6.0
+1586576,Maduru Oya,Padiyathalawa,1.16,0.0,2026-12-12 07:02:27.314,4.0,4.5,6.0
+1586625,Maduru Oya,Padiyathalawa,1.16,1.0,2026-12-12 08:03:59.344,4.0,4.5,6.0
+1586682,Maduru Oya,Padiyathalawa,1.16,0.3,2026-12-12 09:12:35.193,4.0,4.5,6.0
+1586708,Maduru Oya,Padiyathalawa,1.16,1.0,2026-12-12 10:05:44.143,4.0,4.5,6.0
+1586738,Maduru Oya,Padiyathalawa,1.16,1.0,2026-12-12 11:03:35.348,4.0,4.5,6.0

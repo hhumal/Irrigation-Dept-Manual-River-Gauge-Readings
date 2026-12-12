@@ -7046,6 +7046,11 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1584717,Aththanagalu Oya,Dunamale,2.18,0.0,2026-12-10 06:03:00.750,3.3,4.4,5.5
 1584752,Aththanagalu Oya,Dunamale,2.18,0.0,2026-12-10 07:03:10.638,3.3,4.4,5.5
 1584803,Aththanagalu Oya,Dunamale,2.14,0.0,2026-12-10 08:07:57.389,3.3,4.4,5.5
+1584830,Aththanagalu Oya,Dunamale,2.1,0.0,2026-12-10 09:03:19.622,3.3,4.4,5.5
+1584881,Aththanagalu Oya,Dunamale,2.1,0.0,2026-12-10 10:04:58.665,3.3,4.4,5.5
+1584922,Aththanagalu Oya,Dunamale,2.1,0.0,2026-12-10 11:06:26.923,3.3,4.4,5.5
+1584953,Aththanagalu Oya,Dunamale,2.08,0.0,2026-12-10 12:03:09.024,3.3,4.4,5.5
+1584990,Aththanagalu Oya,Dunamale,2.04,0.0,2026-12-10 13:04:43.728,3.3,4.4,5.5
 1585049,Aththanagalu Oya,Dunamale,2.04,0.0,2026-12-10 14:29:19.173,3.3,4.4,5.5
 1585070,Aththanagalu Oya,Dunamale,2.0,0.0,2026-12-10 15:02:57.495,3.3,4.4,5.5
 1585112,Aththanagalu Oya,Dunamale,1.92,0.0,2026-12-10 16:04:32.800,3.3,4.4,5.5
@@ -7068,3 +7073,13 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1585910,Aththanagalu Oya,Dunamale,1.52,0.0,2026-12-11 13:09:34.406,3.3,4.4,5.5
 1585948,Aththanagalu Oya,Dunamale,1.52,0.0,2026-12-11 14:07:22.426,3.3,4.4,5.5
 1585995,Aththanagalu Oya,Dunamale,1.52,0.0,2026-12-11 15:31:47.948,3.3,4.4,5.5
+1586351,Aththanagalu Oya,Dunamale,1.47,0.0,2026-12-12 01:01:29.085,3.3,4.4,5.5
+1586406,Aththanagalu Oya,Dunamale,1.47,0.0,2026-12-12 02:10:11.422,3.3,4.4,5.5
+1586452,Aththanagalu Oya,Dunamale,1.46,0.0,2026-12-12 03:12:02.647,3.3,4.4,5.5
+1586520,Aththanagalu Oya,Dunamale,1.44,0.0,2026-12-12 05:11:00.468,3.3,4.4,5.5
+1586550,Aththanagalu Oya,Dunamale,1.43,0.0,2026-12-12 06:05:37.549,3.3,4.4,5.5
+1586566,Aththanagalu Oya,Dunamale,1.41,0.0,2026-12-12 07:00:58.736,3.3,4.4,5.5
+1586636,Aththanagalu Oya,Dunamale,1.41,0.0,2026-12-12 08:07:30.151,3.3,4.4,5.5
+1586644,Aththanagalu Oya,Dunamale,1.41,0.0,2026-12-12 09:01:06.210,3.3,4.4,5.5
+1586702,Aththanagalu Oya,Dunamale,1.41,0.0,2026-12-12 10:04:28.259,3.3,4.4,5.5
+1586744,Aththanagalu Oya,Dunamale,1.41,0.0,2026-12-12 11:04:16.326,3.3,4.4,5.5

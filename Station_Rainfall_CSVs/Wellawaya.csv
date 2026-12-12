@@ -7115,6 +7115,11 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1584719,Kirindi Oya,Wellawaya,1.25,0.0,2026-12-10 06:03:12.175,4.4,5.4,5.9
 1584753,Kirindi Oya,Wellawaya,1.24,0.0,2026-12-10 07:03:11.283,4.4,5.4,5.9
 1584787,Kirindi Oya,Wellawaya,1.23,0.0,2026-12-10 08:02:55.559,4.4,5.4,5.9
+1584831,Kirindi Oya,Wellawaya,1.23,0.0,2026-12-10 09:03:35.818,4.4,5.4,5.9
+1584868,Kirindi Oya,Wellawaya,1.22,0.0,2026-12-10 10:02:16.656,4.4,5.4,5.9
+1584911,Kirindi Oya,Wellawaya,1.21,0.0,2026-12-10 11:03:34.716,4.4,5.4,5.9
+1584952,Kirindi Oya,Wellawaya,1.2,0.0,2026-12-10 12:03:08.704,4.4,5.4,5.9
+1584986,Kirindi Oya,Wellawaya,1.19,0.0,2026-12-10 13:04:09.772,4.4,5.4,5.9
 1585019,Kirindi Oya,Wellawaya,1.19,0.0,2026-12-10 14:02:35.876,4.4,5.4,5.9
 1585060,Kirindi Oya,Wellawaya,1.19,0.0,2026-12-10 15:02:05.339,4.4,5.4,5.9
 1585107,Kirindi Oya,Wellawaya,1.18,0.0,2026-12-10 16:03:11.828,4.4,5.4,5.9
@@ -7136,3 +7141,15 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1585896,Kirindi Oya,Wellawaya,1.04,0.0,2026-12-11 13:03:34.790,4.4,5.4,5.9
 1585917,Kirindi Oya,Wellawaya,1.04,0.0,2026-12-11 14:00:58.607,4.4,5.4,5.9
 1585960,Kirindi Oya,Wellawaya,1.03,0.0,2026-12-11 15:01:02.152,4.4,5.4,5.9
+1586339,Kirindi Oya,Wellawaya,1.03,0.0,2026-12-12 00:06:22.192,4.4,5.4,5.9
+1586367,Kirindi Oya,Wellawaya,1.02,0.0,2026-12-12 01:03:51.548,4.4,5.4,5.9
+1586382,Kirindi Oya,Wellawaya,1.02,0.0,2026-12-12 02:01:13.576,4.4,5.4,5.9
+1586448,Kirindi Oya,Wellawaya,1.02,0.0,2026-12-12 03:08:25.489,4.4,5.4,5.9
+1586465,Kirindi Oya,Wellawaya,1.0,0.0,2026-12-12 04:01:44.545,4.4,5.4,5.9
+1586521,Kirindi Oya,Wellawaya,1.0,0.0,2026-12-12 05:11:40.240,4.4,5.4,5.9
+1586549,Kirindi Oya,Wellawaya,1.0,0.0,2026-12-12 06:05:12.157,4.4,5.4,5.9
+1586581,Kirindi Oya,Wellawaya,1.01,0.0,2026-12-12 07:03:37.513,4.4,5.4,5.9
+1586605,Kirindi Oya,Wellawaya,1.01,0.0,2026-12-12 08:01:14.936,4.4,5.4,5.9
+1586654,Kirindi Oya,Wellawaya,0.96,0.0,2026-12-12 09:02:15.541,4.4,5.4,5.9
+1586692,Kirindi Oya,Wellawaya,0.96,0.0,2026-12-12 10:02:38.933,4.4,5.4,5.9
+1586730,Kirindi Oya,Wellawaya,0.96,0.0,2026-12-12 11:02:36.941,4.4,5.4,5.9

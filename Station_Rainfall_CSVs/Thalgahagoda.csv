@@ -6936,6 +6936,12 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1584637,Nilwala Ganga,Thalgahagoda,1.58,0.0,2026-12-10 04:00:56.823,1.4,1.7,2.8
 1584693,Nilwala Ganga,Thalgahagoda,1.53,0.0,2026-12-10 05:06:42.474,1.4,1.7,2.8
 1584735,Nilwala Ganga,Thalgahagoda,1.44,0.0,2026-12-10 06:07:59.865,1.4,1.7,2.8
+1584812,Nilwala Ganga,Thalgahagoda,1.35,3.5,2026-12-10 08:20:37.210,1.4,1.7,2.8
+1584848,Nilwala Ganga,Thalgahagoda,1.32,0.0,2026-12-10 09:07:04.129,1.4,1.7,2.8
+1584886,Nilwala Ganga,Thalgahagoda,1.32,0.0,2026-12-10 10:06:21.989,1.4,1.7,2.8
+1584930,Nilwala Ganga,Thalgahagoda,1.3,0.0,2026-12-10 11:12:13.112,1.4,1.7,2.8
+1584970,Nilwala Ganga,Thalgahagoda,1.29,0.0,2026-12-10 12:11:56.424,1.4,1.7,2.8
+1585007,Nilwala Ganga,Thalgahagoda,1.29,0.0,2026-12-10 13:16:34.400,1.4,1.7,2.8
 1585047,Nilwala Ganga,Thalgahagoda,1.29,5.1,2026-12-10 14:09:33.934,1.4,1.7,2.8
 1585087,Nilwala Ganga,Thalgahagoda,1.29,0.0,2026-12-10 15:19:41.769,1.4,1.7,2.8
 1585125,Nilwala Ganga,Thalgahagoda,1.28,0.0,2026-12-10 16:17:07.095,1.4,1.7,2.8
@@ -6956,3 +6962,10 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1585914,Nilwala Ganga,Thalgahagoda,0.93,0.0,2026-12-11 13:22:20.590,1.4,1.7,2.8
 1585942,Nilwala Ganga,Thalgahagoda,0.93,0.0,2026-12-11 14:04:46.678,1.4,1.7,2.8
 1585991,Nilwala Ganga,Thalgahagoda,0.93,0.0,2026-12-11 15:09:52.305,1.4,1.7,2.8
+1586390,Nilwala Ganga,Thalgahagoda,0.77,0.0,2026-12-12 02:02:37.661,1.4,1.7,2.8
+1586422,Nilwala Ganga,Thalgahagoda,0.73,0.0,2026-12-12 03:02:29.642,1.4,1.7,2.8
+1586482,Nilwala Ganga,Thalgahagoda,0.7,0.0,2026-12-12 04:10:59.676,1.4,1.7,2.8
+1586490,Nilwala Ganga,Thalgahagoda,0.76,4.8,2026-12-12 05:00:43.353,1.4,1.7,2.8
+1586559,Nilwala Ganga,Thalgahagoda,0.82,0.0,2026-12-12 06:15:20.160,1.4,1.7,2.8
+1586670,Nilwala Ganga,Thalgahagoda,0.75,0.0,2026-12-12 09:04:25.071,1.4,1.7,2.8
+1586723,Nilwala Ganga,Thalgahagoda,0.73,0.0,2026-12-12 10:19:06.154,1.4,1.7,2.8
