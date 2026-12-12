@@ -6763,6 +6763,9 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1585318,Yan Oya,Horowpothana,3.6,0.0,2026-12-10 21:26:13.285,6.0,7.5,10.5
 1585348,Yan Oya,Horowpothana,3.51,0.0,2026-12-10 22:09:40.841,6.0,7.5,10.5
 1585424,Yan Oya,Horowpothana,3.32,0.0,2026-12-11 00:28:02.725,6.0,7.5,10.5
+1585494,Yan Oya,Horowpothana,3.15,0.0,2026-12-11 02:47:01.411,6.0,7.5,10.5
+1585529,Yan Oya,Horowpothana,3.05,0.0,2026-12-11 03:26:23.407,6.0,7.5,10.5
+1585552,Yan Oya,Horowpothana,3.02,0.0,2026-12-11 04:08:19.964,6.0,7.5,10.5
 1585596,Yan Oya,Horowpothana,3.0,0.0,2026-12-11 05:31:49.230,6.0,7.5,10.5
 1585628,Yan Oya,Horowpothana,2.98,0.0,2026-12-11 06:07:51.029,6.0,7.5,10.5
 1585674,Yan Oya,Horowpothana,2.98,0.0,2026-12-11 07:13:57.454,6.0,7.5,10.5
@@ -6773,6 +6776,7 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1585902,Yan Oya,Horowpothana,2.8,0.0,2026-12-11 13:05:32.963,6.0,7.5,10.5
 1585952,Yan Oya,Horowpothana,2.77,0.0,2026-12-11 14:11:13.571,6.0,7.5,10.5
 1585994,Yan Oya,Horowpothana,2.74,0.0,2026-12-11 15:22:55.404,6.0,7.5,10.5
+1586011,Yan Oya,Horowpothana,2.65,0.0,2026-12-11 16:03:15.957,6.0,7.5,10.5
 1586371,Yan Oya,Horowpothana,2.36,0.0,2026-12-12 01:08:47.340,6.0,7.5,10.5
 1586400,Yan Oya,Horowpothana,2.34,0.0,2026-12-12 02:04:52.422,6.0,7.5,10.5
 1586427,Yan Oya,Horowpothana,2.33,0.0,2026-12-12 03:02:44.238,6.0,7.5,10.5
@@ -6782,3 +6786,14 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1586642,Yan Oya,Horowpothana,2.36,0.0,2026-12-12 08:15:10.492,6.0,7.5,10.5
 1586655,Yan Oya,Horowpothana,2.41,0.0,2026-12-12 09:02:26.744,6.0,7.5,10.5
 1586719,Yan Oya,Horowpothana,2.46,0.0,2026-12-12 10:12:44.529,6.0,7.5,10.5
+1587035,Yan Oya,Horowpothana,2.46,0.0,2026-12-12 18:05:09.658,6.0,7.5,10.5
+1587076,Yan Oya,Horowpothana,2.46,0.0,2026-12-12 19:08:54.878,6.0,7.5,10.5
+1587198,Yan Oya,Horowpothana,2.42,0.0,2026-12-12 22:09:35.173,6.0,7.5,10.5
+1587203,Yan Oya,Horowpothana,2.4,0.0,2026-12-12 22:59:54.488,6.0,7.5,10.5
+1587204,Yan Oya,Horowpothana,2.4,0.0,2026-12-12 23:00:23.985,6.0,7.5,10.5
+1587268,Yan Oya,Horowpothana,2.38,0.0,2026-12-13 00:09:48.574,6.0,7.5,10.5
+1587294,Yan Oya,Horowpothana,2.38,0.0,2026-12-13 01:07:05.968,6.0,7.5,10.5
+1587314,Yan Oya,Horowpothana,2.36,0.0,2026-12-13 02:02:29.124,6.0,7.5,10.5
+1587346,Yan Oya,Horowpothana,2.35,0.0,2026-12-13 03:01:43.250,6.0,7.5,10.5
+1587383,Yan Oya,Horowpothana,2.33,0.0,2026-12-13 04:02:10.930,6.0,7.5,10.5
+1587452,Yan Oya,Horowpothana,2.32,0.0,2026-12-13 05:23:04.371,6.0,7.5,10.5

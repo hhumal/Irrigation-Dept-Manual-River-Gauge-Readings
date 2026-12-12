@@ -7170,6 +7170,10 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1585315,Nilwala Ganga,Panadugama,3.82,0.0,2026-12-10 21:11:59.163,5.0,6.0,7.5
 1585327,Nilwala Ganga,Panadugama,3.81,0.0,2026-12-10 22:01:46.694,5.0,6.0,7.5
 1585404,Nilwala Ganga,Panadugama,3.79,0.0,2026-12-11 00:02:34.598,5.0,6.0,7.5
+1585473,Nilwala Ganga,Panadugama,3.78,0.0,2026-12-11 02:03:08.695,5.0,6.0,7.5
+1585477,Nilwala Ganga,Panadugama,3.77,0.0,2026-12-11 02:03:28.181,5.0,6.0,7.5
+1585513,Nilwala Ganga,Panadugama,3.75,0.0,2026-12-11 03:04:47.185,5.0,6.0,7.5
+1585535,Nilwala Ganga,Panadugama,3.73,0.0,2026-12-11 04:01:20.315,5.0,6.0,7.5
 1585585,Nilwala Ganga,Panadugama,3.72,0.0,2026-12-11 05:05:48.423,5.0,6.0,7.5
 1585621,Nilwala Ganga,Panadugama,3.7,0.0,2026-12-11 06:03:45.928,5.0,6.0,7.5
 1585677,Nilwala Ganga,Panadugama,3.68,0.0,2026-12-11 07:20:48.605,5.0,6.0,7.5
@@ -7192,3 +7196,16 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1586617,Nilwala Ganga,Panadugama,3.34,0.0,2026-12-12 08:03:21.860,5.0,6.0,7.5
 1586673,Nilwala Ganga,Panadugama,3.34,0.0,2026-12-12 09:05:19.699,5.0,6.0,7.5
 1586709,Nilwala Ganga,Panadugama,3.34,0.0,2026-12-12 10:05:55.966,5.0,6.0,7.5
+1587032,Nilwala Ganga,Panadugama,3.36,0.0,2026-12-12 18:03:37.961,5.0,6.0,7.5
+1587060,Nilwala Ganga,Panadugama,3.39,0.3,2026-12-12 19:02:26.827,5.0,6.0,7.5
+1587118,Nilwala Ganga,Panadugama,3.43,0.0,2026-12-12 20:07:15.722,5.0,6.0,7.5
+1587152,Nilwala Ganga,Panadugama,3.45,0.0,2026-12-12 21:06:31.339,5.0,6.0,7.5
+1587153,Nilwala Ganga,Panadugama,3.45,0.0,2026-12-12 21:06:32.401,5.0,6.0,7.5
+1587183,Nilwala Ganga,Panadugama,3.46,0.0,2026-12-12 22:03:06.323,5.0,6.0,7.5
+1587248,Nilwala Ganga,Panadugama,3.47,0.0,2026-12-13 00:04:20.983,5.0,6.0,7.5
+1587250,Nilwala Ganga,Panadugama,3.47,0.0,2026-12-13 00:04:42.732,5.0,6.0,7.5
+1587251,Nilwala Ganga,Panadugama,3.47,0.0,2026-12-13 00:04:43.808,5.0,6.0,7.5
+1587295,Nilwala Ganga,Panadugama,3.46,0.0,2026-12-13 01:07:40.260,5.0,6.0,7.5
+1587338,Nilwala Ganga,Panadugama,3.45,0.0,2026-12-13 02:23:35.747,5.0,6.0,7.5
+1587377,Nilwala Ganga,Panadugama,3.45,0.0,2026-12-13 03:27:05.420,5.0,6.0,7.5
+1587441,Nilwala Ganga,Panadugama,3.44,0.0,2026-12-13 05:06:16.705,5.0,6.0,7.5
