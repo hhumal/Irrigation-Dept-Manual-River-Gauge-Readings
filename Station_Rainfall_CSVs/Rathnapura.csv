@@ -7112,6 +7112,13 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1585925,Kalu Ganga,Rathnapura,1.45,0.0,2026-12-11 14:01:58.261,5.2,7.5,9.5
 1585993,Kalu Ganga,Rathnapura,1.45,0.0,2026-12-11 15:18:59.885,5.2,7.5,9.5
 1586009,Kalu Ganga,Rathnapura,1.48,0.0,2026-12-11 16:02:57.061,5.2,7.5,9.5
+1586069,Kalu Ganga,Rathnapura,1.49,0.0,2026-12-11 17:06:37.953,5.2,7.5,9.5
+1586081,Kalu Ganga,Rathnapura,1.5,0.0,2026-12-11 18:01:16.108,5.2,7.5,9.5
+1586147,Kalu Ganga,Rathnapura,1.49,0.0,2026-12-11 19:05:45.035,5.2,7.5,9.5
+1586162,Kalu Ganga,Rathnapura,1.48,0.0,2026-12-11 20:01:09.237,5.2,7.5,9.5
+1586206,Kalu Ganga,Rathnapura,1.46,0.0,2026-12-11 21:02:08.468,5.2,7.5,9.5
+1586257,Kalu Ganga,Rathnapura,1.45,0.0,2026-12-11 22:05:16.379,5.2,7.5,9.5
+1586297,Kalu Ganga,Rathnapura,1.42,0.0,2026-12-11 23:05:04.779,5.2,7.5,9.5
 1586334,Kalu Ganga,Rathnapura,1.41,0.0,2026-12-12 00:04:29.757,5.2,7.5,9.5
 1586375,Kalu Ganga,Rathnapura,1.4,0.0,2026-12-12 01:10:45.248,5.2,7.5,9.5
 1586402,Kalu Ganga,Rathnapura,1.39,0.0,2026-12-12 02:08:29.103,5.2,7.5,9.5
@@ -7137,3 +7144,13 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1587361,Kalu Ganga,Rathnapura,2.35,0.0,2026-12-13 03:04:58.674,5.2,7.5,9.5
 1587401,Kalu Ganga,Rathnapura,2.23,0.0,2026-12-13 04:09:35.967,5.2,7.5,9.5
 1587444,Kalu Ganga,Rathnapura,2.12,0.0,2026-12-13 05:07:05.916,5.2,7.5,9.5
+1587601,Kalu Ganga,Rathnapura,1.8,0.0,2026-12-13 09:03:14.949,5.2,7.5,9.5
+1587635,Kalu Ganga,Rathnapura,1.75,0.0,2026-12-13 10:03:30.405,5.2,7.5,9.5
+1587695,Kalu Ganga,Rathnapura,1.65,0.0,2026-12-13 11:16:13.745,5.2,7.5,9.5
+1587737,Kalu Ganga,Rathnapura,1.55,0.0,2026-12-13 12:16:00.671,5.2,7.5,9.5
+1587766,Kalu Ganga,Rathnapura,1.5,0.0,2026-12-13 13:05:38.447,5.2,7.5,9.5
+1587795,Kalu Ganga,Rathnapura,1.5,0.3,2026-12-13 14:03:52.538,5.2,7.5,9.5
+1587850,Kalu Ganga,Rathnapura,1.51,0.8,2026-12-13 15:06:28.575,5.2,7.5,9.5
+1587887,Kalu Ganga,Rathnapura,1.58,14.0,2026-12-13 16:06:05.661,5.2,7.5,9.5
+1587934,Kalu Ganga,Rathnapura,1.68,3.1,2026-12-13 17:07:32.056,5.2,7.5,9.5
+1587945,Kalu Ganga,Rathnapura,1.84,0.3,2026-12-13 18:00:40.622,5.2,7.5,9.5
