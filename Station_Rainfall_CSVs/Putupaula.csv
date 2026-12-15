@@ -6525,6 +6525,9 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1587254,Kalu Ganga,Putupaula,0.48,0.0,2026-12-13 00:05:33.290,3.0,4.0,5.0
 1587303,Kalu Ganga,Putupaula,0.51,0.0,2026-12-13 01:14:50.134,3.0,4.0,5.0
 1587439,Kalu Ganga,Putupaula,0.67,0.0,2026-12-13 05:05:54.173,3.0,4.0,5.0
+1587469,Kalu Ganga,Putupaula,0.71,0.0,2026-12-13 06:03:06.825,3.0,4.0,5.0
+1587520,Kalu Ganga,Putupaula,0.95,0.0,2026-12-13 07:04:37.336,3.0,4.0,5.0
+1587539,Kalu Ganga,Putupaula,0.98,0.0,2026-12-13 08:00:40.921,3.0,4.0,5.0
 1587604,Kalu Ganga,Putupaula,0.87,0.0,2026-12-13 09:04:10.654,3.0,4.0,5.0
 1587648,Kalu Ganga,Putupaula,0.75,0.0,2026-12-13 10:06:41.883,3.0,4.0,5.0
 1587681,Kalu Ganga,Putupaula,0.69,0.0,2026-12-13 11:05:43.719,3.0,4.0,5.0
@@ -6535,6 +6538,8 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1587886,Kalu Ganga,Putupaula,0.77,1.1,2026-12-13 16:05:33.268,3.0,4.0,5.0
 1587911,Kalu Ganga,Putupaula,0.8,0.5,2026-12-13 17:02:12.456,3.0,4.0,5.0
 1587943,Kalu Ganga,Putupaula,0.78,0.7,2026-12-13 18:00:33.544,3.0,4.0,5.0
+1587989,Kalu Ganga,Putupaula,0.75,0.5,2026-12-13 19:02:55.404,3.0,4.0,5.0
+1588045,Kalu Ganga,Putupaula,0.7,0.0,2026-12-13 20:06:49.614,3.0,4.0,5.0
 1588233,Kalu Ganga,Putupaula,0.59,0.0,2026-12-14 01:12:52.428,3.0,4.0,5.0
 1588292,Kalu Ganga,Putupaula,0.66,0.0,2026-12-14 03:03:50.531,3.0,4.0,5.0
 1588338,Kalu Ganga,Putupaula,0.73,0.0,2026-12-14 04:36:46.189,3.0,4.0,5.0
@@ -6545,3 +6550,12 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1588505,Kalu Ganga,Putupaula,0.9,0.0,2026-12-14 09:01:21.107,3.0,4.0,5.0
 1588556,Kalu Ganga,Putupaula,0.84,0.0,2026-12-14 10:03:11.673,3.0,4.0,5.0
 1588600,Kalu Ganga,Putupaula,0.72,0.0,2026-12-14 11:04:36.292,3.0,4.0,5.0
+1589109,Kalu Ganga,Putupaula,0.56,0.0,2026-12-15 00:04:20.146,3.0,4.0,5.0
+1589209,Kalu Ganga,Putupaula,0.71,0.0,2026-12-15 03:04:56.625,3.0,4.0,5.0
+1589261,Kalu Ganga,Putupaula,0.76,0.0,2026-12-15 04:56:19.482,3.0,4.0,5.0
+1589298,Kalu Ganga,Putupaula,0.82,0.0,2026-12-15 05:55:56.312,3.0,4.0,5.0
+1589318,Kalu Ganga,Putupaula,0.91,0.0,2026-12-15 06:03:48.771,3.0,4.0,5.0
+1589371,Kalu Ganga,Putupaula,0.93,0.0,2026-12-15 07:09:28.022,3.0,4.0,5.0
+1589406,Kalu Ganga,Putupaula,0.91,0.0,2026-12-15 08:05:50.419,3.0,4.0,5.0
+1589454,Kalu Ganga,Putupaula,0.89,0.0,2026-12-15 09:04:40.465,3.0,4.0,5.0
+1589494,Kalu Ganga,Putupaula,0.85,0.0,2026-12-15 10:05:27.637,3.0,4.0,5.0

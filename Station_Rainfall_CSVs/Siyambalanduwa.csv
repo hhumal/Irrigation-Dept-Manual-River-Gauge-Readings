@@ -7130,6 +7130,9 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1587357,Heda Oya,Siyambalanduwa,1.72,0.0,2026-12-13 03:04:36.359,4.5,6.0,7.0
 1587399,Heda Oya,Siyambalanduwa,1.69,0.7,2026-12-13 04:05:21.369,4.5,6.0,7.0
 1587428,Heda Oya,Siyambalanduwa,1.65,0.2,2026-12-13 05:02:11.983,4.5,6.0,7.0
+1587474,Heda Oya,Siyambalanduwa,1.57,0.0,2026-12-13 06:03:56.929,4.5,6.0,7.0
+1587523,Heda Oya,Siyambalanduwa,1.48,0.0,2026-12-13 07:05:43.386,4.5,6.0,7.0
+1587541,Heda Oya,Siyambalanduwa,1.42,0.0,2026-12-13 08:01:08.398,4.5,6.0,7.0
 1587606,Heda Oya,Siyambalanduwa,1.37,0.0,2026-12-13 09:04:15.420,4.5,6.0,7.0
 1587629,Heda Oya,Siyambalanduwa,1.36,0.0,2026-12-13 10:02:14.647,4.5,6.0,7.0
 1587674,Heda Oya,Siyambalanduwa,1.35,0.0,2026-12-13 11:02:40.337,4.5,6.0,7.0
@@ -7140,6 +7143,9 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1587867,Heda Oya,Siyambalanduwa,1.23,0.0,2026-12-13 16:01:23.053,4.5,6.0,7.0
 1587909,Heda Oya,Siyambalanduwa,1.21,1.1,2026-12-13 17:02:08.786,4.5,6.0,7.0
 1587953,Heda Oya,Siyambalanduwa,1.22,0.0,2026-12-13 18:02:26.638,4.5,6.0,7.0
+1587994,Heda Oya,Siyambalanduwa,1.23,0.0,2026-12-13 19:03:56.736,4.5,6.0,7.0
+1588018,Heda Oya,Siyambalanduwa,1.3,0.0,2026-12-13 20:00:52.732,4.5,6.0,7.0
+1588062,Heda Oya,Siyambalanduwa,1.3,0.0,2026-12-13 21:01:47.325,4.5,6.0,7.0
 1588234,Heda Oya,Siyambalanduwa,1.41,0.0,2026-12-14 01:13:18.434,4.5,6.0,7.0
 1588256,Heda Oya,Siyambalanduwa,1.4,0.0,2026-12-14 02:05:46.473,4.5,6.0,7.0
 1588272,Heda Oya,Siyambalanduwa,1.33,0.0,2026-12-14 03:00:10.420,4.5,6.0,7.0
@@ -7151,3 +7157,14 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1588507,Heda Oya,Siyambalanduwa,1.19,0.0,2026-12-14 09:01:31.248,4.5,6.0,7.0
 1588566,Heda Oya,Siyambalanduwa,1.16,0.0,2026-12-14 10:04:57.478,4.5,6.0,7.0
 1588614,Heda Oya,Siyambalanduwa,1.15,0.0,2026-12-14 11:10:50.216,4.5,6.0,7.0
+1589104,Heda Oya,Siyambalanduwa,1.15,0.0,2026-12-15 00:03:39.252,4.5,6.0,7.0
+1589140,Heda Oya,Siyambalanduwa,1.12,0.0,2026-12-15 01:02:53.764,4.5,6.0,7.0
+1589170,Heda Oya,Siyambalanduwa,1.1,0.0,2026-12-15 02:02:28.289,4.5,6.0,7.0
+1589210,Heda Oya,Siyambalanduwa,1.12,0.5,2026-12-15 03:05:05.301,4.5,6.0,7.0
+1589253,Heda Oya,Siyambalanduwa,1.14,0.2,2026-12-15 04:07:34.891,4.5,6.0,7.0
+1589278,Heda Oya,Siyambalanduwa,1.13,0.0,2026-12-15 05:05:06.974,4.5,6.0,7.0
+1589320,Heda Oya,Siyambalanduwa,1.11,0.0,2026-12-15 06:04:20.632,4.5,6.0,7.0
+1589376,Heda Oya,Siyambalanduwa,1.09,0.0,2026-12-15 07:12:56.281,4.5,6.0,7.0
+1589404,Heda Oya,Siyambalanduwa,1.08,0.0,2026-12-15 08:05:05.566,4.5,6.0,7.0
+1589430,Heda Oya,Siyambalanduwa,1.07,0.0,2026-12-15 09:02:05.306,4.5,6.0,7.0
+1589483,Heda Oya,Siyambalanduwa,1.06,0.0,2026-12-15 10:03:41.150,4.5,6.0,7.0

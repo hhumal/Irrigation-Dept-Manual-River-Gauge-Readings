@@ -7128,6 +7128,8 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1587385,Mahaweli Ganga,Peradeniya,3.68,0.0,2026-12-13 04:02:16.151,5.0,7.0,9.0
 1587386,Mahaweli Ganga,Peradeniya,3.68,0.0,2026-12-13 04:02:17.309,5.0,7.0,9.0
 1587421,Mahaweli Ganga,Peradeniya,3.68,0.0,2026-12-13 05:01:41.088,5.0,7.0,9.0
+1587492,Mahaweli Ganga,Peradeniya,3.62,0.0,2026-12-13 06:09:34.747,5.0,7.0,9.0
+1587514,Mahaweli Ganga,Peradeniya,3.54,0.0,2026-12-13 07:02:42.474,5.0,7.0,9.0
 1587563,Mahaweli Ganga,Peradeniya,3.5,0.0,2026-12-13 08:05:17.027,5.0,7.0,9.0
 1587588,Mahaweli Ganga,Peradeniya,3.49,0.0,2026-12-13 09:01:54.490,5.0,7.0,9.0
 1587630,Mahaweli Ganga,Peradeniya,3.45,0.0,2026-12-13 10:02:21.911,5.0,7.0,9.0
@@ -7139,6 +7141,9 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1587895,Mahaweli Ganga,Peradeniya,3.2,0.2,2026-12-13 16:09:36.654,5.0,7.0,9.0
 1587938,Mahaweli Ganga,Peradeniya,3.24,0.0,2026-12-13 17:09:28.396,5.0,7.0,9.0
 1587947,Mahaweli Ganga,Peradeniya,3.33,0.0,2026-12-13 18:01:41.372,5.0,7.0,9.0
+1588009,Mahaweli Ganga,Peradeniya,3.35,0.0,2026-12-13 19:07:52.555,5.0,7.0,9.0
+1588042,Mahaweli Ganga,Peradeniya,3.45,0.6,2026-12-13 20:06:11.556,5.0,7.0,9.0
+1588074,Mahaweli Ganga,Peradeniya,3.52,0.0,2026-12-13 21:03:28.890,5.0,7.0,9.0
 1588209,Mahaweli Ganga,Peradeniya,3.81,0.0,2026-12-14 01:01:23.649,5.0,7.0,9.0
 1588254,Mahaweli Ganga,Peradeniya,3.74,0.0,2026-12-14 02:04:29.167,5.0,7.0,9.0
 1588295,Mahaweli Ganga,Peradeniya,3.7,0.0,2026-12-14 03:04:22.028,5.0,7.0,9.0
@@ -7149,3 +7154,14 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1588502,Mahaweli Ganga,Peradeniya,3.45,0.0,2026-12-14 09:01:14.424,5.0,7.0,9.0
 1588570,Mahaweli Ganga,Peradeniya,3.4,0.0,2026-12-14 10:06:05.916,5.0,7.0,9.0
 1588606,Mahaweli Ganga,Peradeniya,3.39,0.0,2026-12-14 11:06:10.033,5.0,7.0,9.0
+1589098,Mahaweli Ganga,Peradeniya,3.51,0.0,2026-12-15 00:02:13.079,5.0,7.0,9.0
+1589126,Mahaweli Ganga,Peradeniya,3.55,0.0,2026-12-15 01:00:08.103,5.0,7.0,9.0
+1589168,Mahaweli Ganga,Peradeniya,3.5,0.0,2026-12-15 02:02:19.844,5.0,7.0,9.0
+1589201,Mahaweli Ganga,Peradeniya,3.51,0.0,2026-12-15 03:03:18.430,5.0,7.0,9.0
+1589239,Mahaweli Ganga,Peradeniya,3.52,0.0,2026-12-15 04:02:31.831,5.0,7.0,9.0
+1589262,Mahaweli Ganga,Peradeniya,3.52,0.0,2026-12-15 05:00:18.507,5.0,7.0,9.0
+1589324,Mahaweli Ganga,Peradeniya,3.53,0.0,2026-12-15 06:04:52.815,5.0,7.0,9.0
+1589359,Mahaweli Ganga,Peradeniya,3.5,0.0,2026-12-15 07:06:03.408,5.0,7.0,9.0
+1589398,Mahaweli Ganga,Peradeniya,3.5,0.0,2026-12-15 08:04:07.830,5.0,7.0,9.0
+1589449,Mahaweli Ganga,Peradeniya,3.53,0.0,2026-12-15 09:04:08.203,5.0,7.0,9.0
+1589499,Mahaweli Ganga,Peradeniya,3.4,0.0,2026-12-15 10:08:54.900,5.0,7.0,9.0

@@ -6543,6 +6543,10 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1587354,Kalu Ganga,Kalawellawa (Millakanda),2.46,0.0,2026-12-13 03:02:46.703,5.0,6.5,8.0
 1587446,Kalu Ganga,Kalawellawa (Millakanda),2.72,0.0,2026-12-13 05:08:39.909,5.0,6.5,8.0
 1587447,Kalu Ganga,Kalawellawa (Millakanda),2.72,0.0,2026-12-13 05:08:57.744,5.0,6.5,8.0
+1587455,Kalu Ganga,Kalawellawa (Millakanda),2.59,0.0,2026-12-13 05:55:01.142,5.0,6.5,8.0
+1587456,Kalu Ganga,Kalawellawa (Millakanda),2.72,0.0,2026-12-13 05:55:42.562,5.0,6.5,8.0
+1587462,Kalu Ganga,Kalawellawa (Millakanda),2.73,0.0,2026-12-13 06:01:17.719,5.0,6.5,8.0
+1587537,Kalu Ganga,Kalawellawa (Millakanda),2.67,0.0,2026-12-13 07:25:28.809,5.0,6.5,8.0
 1587568,Kalu Ganga,Kalawellawa (Millakanda),2.62,0.0,2026-12-13 08:06:27.811,5.0,6.5,8.0
 1587614,Kalu Ganga,Kalawellawa (Millakanda),2.55,0.0,2026-12-13 09:06:41.409,5.0,6.5,8.0
 1587637,Kalu Ganga,Kalawellawa (Millakanda),2.51,0.0,2026-12-13 10:04:05.706,5.0,6.5,8.0
@@ -6554,6 +6558,9 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1587899,Kalu Ganga,Kalawellawa (Millakanda),2.41,0.0,2026-12-13 16:18:53.661,5.0,6.5,8.0
 1587932,Kalu Ganga,Kalawellawa (Millakanda),2.51,0.0,2026-12-13 17:06:47.384,5.0,6.5,8.0
 1587952,Kalu Ganga,Kalawellawa (Millakanda),2.6,1.0,2026-12-13 18:02:22.016,5.0,6.5,8.0
+1588013,Kalu Ganga,Kalawellawa (Millakanda),2.64,0.0,2026-12-13 19:12:11.364,5.0,6.5,8.0
+1588051,Kalu Ganga,Kalawellawa (Millakanda),2.68,0.0,2026-12-13 20:11:56.586,5.0,6.5,8.0
+1588064,Kalu Ganga,Kalawellawa (Millakanda),2.74,0.0,2026-12-13 21:01:50.639,5.0,6.5,8.0
 1588225,Kalu Ganga,Kalawellawa (Millakanda),2.86,0.0,2026-12-14 01:05:02.986,5.0,6.5,8.0
 1588263,Kalu Ganga,Kalawellawa (Millakanda),2.89,0.0,2026-12-14 02:09:28.809,5.0,6.5,8.0
 1588286,Kalu Ganga,Kalawellawa (Millakanda),2.91,0.0,2026-12-14 03:02:56.777,5.0,6.5,8.0
@@ -6565,3 +6572,14 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1588513,Kalu Ganga,Kalawellawa (Millakanda),3.47,0.0,2026-12-14 09:02:37.035,5.0,6.5,8.0
 1588551,Kalu Ganga,Kalawellawa (Millakanda),3.42,0.0,2026-12-14 10:02:22.777,5.0,6.5,8.0
 1588593,Kalu Ganga,Kalawellawa (Millakanda),3.34,0.0,2026-12-14 11:02:37.588,5.0,6.5,8.0
+1589124,Kalu Ganga,Kalawellawa (Millakanda),2.95,0.0,2026-12-15 00:11:29.435,5.0,6.5,8.0
+1589143,Kalu Ganga,Kalawellawa (Millakanda),2.95,0.75,2026-12-15 01:03:10.222,5.0,6.5,8.0
+1589181,Kalu Ganga,Kalawellawa (Millakanda),2.95,0.0,2026-12-15 02:04:57.795,5.0,6.5,8.0
+1589226,Kalu Ganga,Kalawellawa (Millakanda),3.0,0.0,2026-12-15 03:21:12.955,5.0,6.5,8.0
+1589256,Kalu Ganga,Kalawellawa (Millakanda),3.09,0.75,2026-12-15 04:09:31.283,5.0,6.5,8.0
+1589267,Kalu Ganga,Kalawellawa (Millakanda),3.16,0.0,2026-12-15 05:01:37.523,5.0,6.5,8.0
+1589299,Kalu Ganga,Kalawellawa (Millakanda),3.1,0.0,2026-12-15 06:00:10.191,5.0,6.5,8.0
+1589363,Kalu Ganga,Kalawellawa (Millakanda),3.1,0.0,2026-12-15 07:06:41.635,5.0,6.5,8.0
+1589419,Kalu Ganga,Kalawellawa (Millakanda),3.13,0.0,2026-12-15 08:14:35.699,5.0,6.5,8.0
+1589438,Kalu Ganga,Kalawellawa (Millakanda),3.14,0.0,2026-12-15 09:02:52.950,5.0,6.5,8.0
+1589468,Kalu Ganga,Kalawellawa (Millakanda),3.16,0.0,2026-12-15 10:01:58.111,5.0,6.5,8.0
