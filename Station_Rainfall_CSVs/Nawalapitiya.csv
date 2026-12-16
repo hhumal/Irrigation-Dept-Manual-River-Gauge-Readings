@@ -7170,6 +7170,10 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1589388,Mahaweli Ganga,Nawalapitiya,1.29,0.0,2026-12-15 08:01:56.927,3.5,5.0,6.0
 1589425,Mahaweli Ganga,Nawalapitiya,1.27,0.0,2026-12-15 09:01:31.167,3.5,5.0,6.0
 1589479,Mahaweli Ganga,Nawalapitiya,1.27,0.0,2026-12-15 10:03:08.966,3.5,5.0,6.0
+1589514,Mahaweli Ganga,Nawalapitiya,1.26,0.0,2026-12-15 11:02:50.114,3.5,5.0,6.0
+1589564,Mahaweli Ganga,Nawalapitiya,1.25,0.0,2026-12-15 12:02:57.155,3.5,5.0,6.0
+1589587,Mahaweli Ganga,Nawalapitiya,1.25,0.0,2026-12-15 13:01:41.463,3.5,5.0,6.0
+1589639,Mahaweli Ganga,Nawalapitiya,1.24,0.0,2026-12-15 14:03:20.025,3.5,5.0,6.0
 1589997,Mahaweli Ganga,Nawalapitiya,1.23,0.0,2026-12-15 23:11:46.957,3.5,5.0,6.0
 1589998,Mahaweli Ganga,Nawalapitiya,1.23,0.0,2026-12-15 23:12:07.292,3.5,5.0,6.0
 1590004,Mahaweli Ganga,Nawalapitiya,1.23,0.0,2026-12-16 00:00:40.784,3.5,5.0,6.0
@@ -7194,3 +7198,11 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1590709,Mahaweli Ganga,Nawalapitiya,1.19,0.0,2026-12-16 18:02:31.635,3.5,5.0,6.0
 1590746,Mahaweli Ganga,Nawalapitiya,1.19,0.0,2026-12-16 19:01:23.022,3.5,5.0,6.0
 1590777,Mahaweli Ganga,Nawalapitiya,1.19,0.0,2026-12-16 20:01:07.972,3.5,5.0,6.0
+1590814,Mahaweli Ganga,Nawalapitiya,1.18,0.0,2026-12-16 21:00:48.650,3.5,5.0,6.0
+1590853,Mahaweli Ganga,Nawalapitiya,1.18,0.0,2026-12-16 22:01:10.680,3.5,5.0,6.0
+1590887,Mahaweli Ganga,Nawalapitiya,1.18,0.0,2026-12-16 23:00:10.286,3.5,5.0,6.0
+1590922,Mahaweli Ganga,Nawalapitiya,1.18,0.0,2026-12-17 00:00:54.775,3.5,5.0,6.0
+1590955,Mahaweli Ganga,Nawalapitiya,1.18,,2026-12-17 01:00:36.830,3.5,5.0,6.0
+1591005,Mahaweli Ganga,Nawalapitiya,1.17,0.0,2026-12-17 02:05:56.448,3.5,5.0,6.0
+1591022,Mahaweli Ganga,Nawalapitiya,1.17,0.0,2026-12-17 03:00:56.248,3.5,5.0,6.0
+1591061,Mahaweli Ganga,Nawalapitiya,1.17,0.0,2026-12-17 04:01:22.301,3.5,5.0,6.0
