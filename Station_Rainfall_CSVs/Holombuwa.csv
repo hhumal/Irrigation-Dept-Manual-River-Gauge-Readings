@@ -7275,6 +7275,10 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1588849,Kelani Ganga,Holombuwa,0.69,0.0,2026-12-14 17:06:35.182,3.0,4.0,6.0
 1588894,Kelani Ganga,Holombuwa,0.79,1.1,2026-12-14 18:06:01.356,3.0,4.0,6.0
 1588918,Kelani Ganga,Holombuwa,0.71,4.2,2026-12-14 19:03:34.038,3.0,4.0,6.0
+1588958,Kelani Ganga,Holombuwa,0.88,16.0,2026-12-14 20:04:40.905,3.0,4.0,6.0
+1589001,Kelani Ganga,Holombuwa,1.55,13.4,2026-12-14 21:06:48.626,3.0,4.0,6.0
+1589035,Kelani Ganga,Holombuwa,1.9,1.7,2026-12-14 22:04:33.052,3.0,4.0,6.0
+1589072,Kelani Ganga,Holombuwa,2.03,0.0,2026-12-14 23:03:52.765,3.0,4.0,6.0
 1589123,Kelani Ganga,Holombuwa,2.05,0.0,2026-12-15 00:11:00.440,3.0,4.0,6.0
 1589156,Kelani Ganga,Holombuwa,2.05,0.0,2026-12-15 01:18:44.541,3.0,4.0,6.0
 1589179,Kelani Ganga,Holombuwa,1.78,0.0,2026-12-15 02:04:43.349,3.0,4.0,6.0
@@ -7298,3 +7302,14 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1590282,Kelani Ganga,Holombuwa,0.82,0.0,2026-12-16 07:05:43.008,3.0,4.0,6.0
 1590322,Kelani Ganga,Holombuwa,0.8,0.0,2026-12-16 08:05:34.065,3.0,4.0,6.0
 1590364,Kelani Ganga,Holombuwa,0.8,0.0,2026-12-16 09:04:35.775,3.0,4.0,6.0
+1590403,Kelani Ganga,Holombuwa,0.8,0.0,2026-12-16 10:04:30.845,3.0,4.0,6.0
+1590443,Kelani Ganga,Holombuwa,0.8,0.0,2026-12-16 11:04:21.801,3.0,4.0,6.0
+1590485,Kelani Ganga,Holombuwa,0.81,0.0,2026-12-16 12:04:46.563,3.0,4.0,6.0
+1590524,Kelani Ganga,Holombuwa,0.79,0.0,2026-12-16 13:04:57.088,3.0,4.0,6.0
+1590555,Kelani Ganga,Holombuwa,0.79,0.0,2026-12-16 14:03:50.351,3.0,4.0,6.0
+1590607,Kelani Ganga,Holombuwa,0.77,0.0,2026-12-16 15:05:31.648,3.0,4.0,6.0
+1590641,Kelani Ganga,Holombuwa,0.76,0.0,2026-12-16 16:03:49.046,3.0,4.0,6.0
+1590679,Kelani Ganga,Holombuwa,0.75,0.0,2026-12-16 17:05:22.367,3.0,4.0,6.0
+1590713,Kelani Ganga,Holombuwa,0.74,0.0,2026-12-16 18:03:14.737,3.0,4.0,6.0
+1590764,Kelani Ganga,Holombuwa,0.74,0.0,2026-12-16 19:04:59.623,3.0,4.0,6.0
+1590811,Kelani Ganga,Holombuwa,0.73,0.0,2026-12-16 20:13:17.776,3.0,4.0,6.0

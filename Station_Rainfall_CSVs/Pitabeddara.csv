@@ -7067,6 +7067,10 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1588882,Nilwala Ganga,Pitabeddara,1.08,2.3,2026-12-14 18:02:44.275,4.0,5.0,6.5
 1588923,Nilwala Ganga,Pitabeddara,1.2,0.0,2026-12-14 19:04:21.582,4.0,5.0,6.5
 1588943,Nilwala Ganga,Pitabeddara,1.32,0.0,2026-12-14 20:01:38.050,4.0,5.0,6.5
+1589009,Nilwala Ganga,Pitabeddara,1.9,0.0,2026-12-14 21:14:34.841,4.0,5.0,6.5
+1589037,Nilwala Ganga,Pitabeddara,2.12,0.0,2026-12-14 22:05:12.511,4.0,5.0,6.5
+1589051,Nilwala Ganga,Pitabeddara,2.73,0.0,2026-12-14 22:58:59.366,4.0,5.0,6.5
+1589052,Nilwala Ganga,Pitabeddara,2.73,0.0,2026-12-14 23:00:14.149,4.0,5.0,6.5
 1589107,Nilwala Ganga,Pitabeddara,3.1,0.0,2026-12-15 00:04:03.796,4.0,5.0,6.5
 1589144,Nilwala Ganga,Pitabeddara,3.44,0.0,2026-12-15 01:03:23.629,4.0,5.0,6.5
 1589167,Nilwala Ganga,Pitabeddara,3.6,0.0,2026-12-15 02:02:16.152,4.0,5.0,6.5
@@ -7089,3 +7093,13 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1590324,Nilwala Ganga,Pitabeddara,1.15,0.0,2026-12-16 08:05:39.322,4.0,5.0,6.5
 1590334,Nilwala Ganga,Pitabeddara,1.15,0.0,2026-12-16 08:14:03.916,4.0,5.0,6.5
 1590360,Nilwala Ganga,Pitabeddara,1.13,0.0,2026-12-16 09:04:16.031,4.0,5.0,6.5
+1590434,Nilwala Ganga,Pitabeddara,1.11,0.0,2026-12-16 11:03:02.824,4.0,5.0,6.5
+1590484,Nilwala Ganga,Pitabeddara,1.1,0.0,2026-12-16 12:04:26.130,4.0,5.0,6.5
+1590510,Nilwala Ganga,Pitabeddara,1.09,0.0,2026-12-16 13:02:37.678,4.0,5.0,6.5
+1590571,Nilwala Ganga,Pitabeddara,1.08,0.0,2026-12-16 14:12:05.574,4.0,5.0,6.5
+1590613,Nilwala Ganga,Pitabeddara,1.07,0.0,2026-12-16 15:07:26.724,4.0,5.0,6.5
+1590652,Nilwala Ganga,Pitabeddara,1.06,0.0,2026-12-16 16:08:03.252,4.0,5.0,6.5
+1590660,Nilwala Ganga,Pitabeddara,1.05,0.0,2026-12-16 17:00:43.547,4.0,5.0,6.5
+1590726,Nilwala Ganga,Pitabeddara,1.04,0.0,2026-12-16 18:05:25.104,4.0,5.0,6.5
+1590752,Nilwala Ganga,Pitabeddara,1.04,0.0,2026-12-16 19:01:59.947,4.0,5.0,6.5
+1590792,Nilwala Ganga,Pitabeddara,1.03,0.0,2026-12-16 20:03:15.366,4.0,5.0,6.5

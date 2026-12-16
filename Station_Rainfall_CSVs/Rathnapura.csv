@@ -7189,6 +7189,10 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1588853,Kalu Ganga,Rathnapura,1.63,0.8,2026-12-14 17:08:02.546,5.2,7.5,9.5
 1588863,Kalu Ganga,Rathnapura,1.6,0.0,2026-12-14 18:00:30.128,5.2,7.5,9.5
 1588921,Kalu Ganga,Rathnapura,1.59,0.0,2026-12-14 19:04:01.525,5.2,7.5,9.5
+1588968,Kalu Ganga,Rathnapura,1.63,0.0,2026-12-14 20:07:21.869,5.2,7.5,9.5
+1589007,Kalu Ganga,Rathnapura,1.78,27.4,2026-12-14 21:10:55.901,5.2,7.5,9.5
+1589047,Kalu Ganga,Rathnapura,1.97,5.2,2026-12-14 22:11:34.083,5.2,7.5,9.5
+1589074,Kalu Ganga,Rathnapura,2.32,0.0,2026-12-14 23:04:36.001,5.2,7.5,9.5
 1589119,Kalu Ganga,Rathnapura,3.05,0.0,2026-12-15 00:07:39.934,5.2,7.5,9.5
 1589137,Kalu Ganga,Rathnapura,3.56,0.0,2026-12-15 01:02:31.243,5.2,7.5,9.5
 1589228,Kalu Ganga,Rathnapura,4.0,0.0,2026-12-15 03:26:35.316,5.2,7.5,9.5
@@ -7210,3 +7214,14 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1590272,Kalu Ganga,Rathnapura,2.33,0.0,2026-12-16 07:03:09.032,5.2,7.5,9.5
 1590314,Kalu Ganga,Rathnapura,2.26,0.0,2026-12-16 08:03:10.437,5.2,7.5,9.5
 1590367,Kalu Ganga,Rathnapura,2.19,0.0,2026-12-16 09:04:53.299,5.2,7.5,9.5
+1590400,Kalu Ganga,Rathnapura,2.13,0.0,2026-12-16 10:04:22.680,5.2,7.5,9.5
+1590435,Kalu Ganga,Rathnapura,2.07,0.0,2026-12-16 11:03:04.291,5.2,7.5,9.5
+1590492,Kalu Ganga,Rathnapura,2.0,0.0,2026-12-16 12:09:37.902,5.2,7.5,9.5
+1590518,Kalu Ganga,Rathnapura,1.96,0.0,2026-12-16 13:03:26.846,5.2,7.5,9.5
+1590574,Kalu Ganga,Rathnapura,1.92,0.0,2026-12-16 14:14:06.918,5.2,7.5,9.5
+1590610,Kalu Ganga,Rathnapura,1.9,0.0,2026-12-16 15:06:15.284,5.2,7.5,9.5
+1590644,Kalu Ganga,Rathnapura,1.88,0.0,2026-12-16 16:04:33.740,5.2,7.5,9.5
+1590692,Kalu Ganga,Rathnapura,1.87,0.0,2026-12-16 17:12:00.099,5.2,7.5,9.5
+1590717,Kalu Ganga,Rathnapura,1.85,0.0,2026-12-16 18:03:46.771,5.2,7.5,9.5
+1590763,Kalu Ganga,Rathnapura,1.83,0.0,2026-12-16 19:03:56.361,5.2,7.5,9.5
+1590779,Kalu Ganga,Rathnapura,1.8,0.0,2026-12-16 20:01:16.101,5.2,7.5,9.5

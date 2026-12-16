@@ -7064,6 +7064,9 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1588830,Kirindi Oya,Thanamalwila,0.95,0.5,2026-12-14 17:02:08.721,4.0,5.0,5.5
 1588884,Kirindi Oya,Thanamalwila,0.93,0.0,2026-12-14 18:03:04.296,4.0,5.0,5.5
 1588932,Kirindi Oya,Thanamalwila,0.93,0.0,2026-12-14 19:07:17.905,4.0,5.0,5.5
+1588953,Kirindi Oya,Thanamalwila,0.93,0.0,2026-12-14 20:03:02.840,4.0,5.0,5.5
+1589000,Kirindi Oya,Thanamalwila,0.93,0.0,2026-12-14 21:06:48.568,4.0,5.0,5.5
+1589031,Kirindi Oya,Thanamalwila,0.94,0.0,2026-12-14 22:03:58.626,4.0,5.0,5.5
 1589081,Kirindi Oya,Thanamalwila,0.96,0.0,2026-12-14 23:06:58.697,4.0,5.0,5.5
 1589121,Kirindi Oya,Thanamalwila,1.28,0.0,2026-12-15 00:08:13.066,4.0,5.0,5.5
 1589150,Kirindi Oya,Thanamalwila,1.82,0.0,2026-12-15 01:05:19.014,4.0,5.0,5.5
@@ -7086,3 +7089,13 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1590263,Kirindi Oya,Thanamalwila,1.28,0.0,2026-12-16 07:01:30.393,4.0,5.0,5.5
 1590306,Kirindi Oya,Thanamalwila,1.27,0.0,2026-12-16 08:02:27.166,4.0,5.0,5.5
 1590357,Kirindi Oya,Thanamalwila,1.26,0.0,2026-12-16 09:03:53.891,4.0,5.0,5.5
+1590421,Kirindi Oya,Thanamalwila,1.23,0.0,2026-12-16 11:01:16.424,4.0,5.0,5.5
+1590479,Kirindi Oya,Thanamalwila,1.23,0.0,2026-12-16 12:03:31.005,4.0,5.0,5.5
+1590507,Kirindi Oya,Thanamalwila,1.23,0.0,2026-12-16 13:02:10.496,4.0,5.0,5.5
+1590566,Kirindi Oya,Thanamalwila,1.22,0.0,2026-12-16 14:07:49.344,4.0,5.0,5.5
+1590583,Kirindi Oya,Thanamalwila,1.21,0.0,2026-12-16 15:01:53.522,4.0,5.0,5.5
+1590621,Kirindi Oya,Thanamalwila,1.1,0.0,2026-12-16 16:01:36.345,4.0,5.0,5.5
+1590664,Kirindi Oya,Thanamalwila,1.01,0.0,2026-12-16 17:01:45.782,4.0,5.0,5.5
+1590705,Kirindi Oya,Thanamalwila,0.98,0.0,2026-12-16 18:02:12.120,4.0,5.0,5.5
+1590745,Kirindi Oya,Thanamalwila,0.95,0.0,2026-12-16 19:01:19.827,4.0,5.0,5.5
+1590787,Kirindi Oya,Thanamalwila,0.96,0.0,2026-12-16 20:02:41.504,4.0,5.0,5.5
