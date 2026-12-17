@@ -7183,6 +7183,8 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1589808,Kelani Ganga,Norwood,0.94,0.0,2026-12-15 18:04:41.467,1.5,3.0,4.5
 1589846,Kelani Ganga,Norwood,0.93,0.0,2026-12-15 19:03:47.210,1.5,3.0,4.5
 1589878,Kelani Ganga,Norwood,0.94,0.0,2026-12-15 20:03:14.561,1.5,3.0,4.5
+1589922,Kelani Ganga,Norwood,0.92,0.0,2026-12-15 21:03:49.882,1.5,3.0,4.5
+1589948,Kelani Ganga,Norwood,0.92,0.0,2026-12-15 22:02:35.597,1.5,3.0,4.5
 1589990,Kelani Ganga,Norwood,0.91,0.0,2026-12-15 23:06:57.352,1.5,3.0,4.5
 1590015,Kelani Ganga,Norwood,0.9,0.0,2026-12-16 00:02:55.863,1.5,3.0,4.5
 1590053,Kelani Ganga,Norwood,0.9,0.0,2026-12-16 01:02:32.198,1.5,3.0,4.5
@@ -7218,3 +7220,13 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1591228,Kelani Ganga,Norwood,0.8,0.0,2026-12-17 08:04:06.855,1.5,3.0,4.5
 1591274,Kelani Ganga,Norwood,0.79,0.0,2026-12-17 09:05:33.690,1.5,3.0,4.5
 1591305,Kelani Ganga,Norwood,0.79,0.0,2026-12-17 10:02:47.372,1.5,3.0,4.5
+1591345,Kelani Ganga,Norwood,0.78,0.0,2026-12-17 11:02:56.788,1.5,3.0,4.5
+1591400,Kelani Ganga,Norwood,0.79,0.0,2026-12-17 12:07:21.688,1.5,3.0,4.5
+1591427,Kelani Ganga,Norwood,0.78,0.0,2026-12-17 13:03:23.063,1.5,3.0,4.5
+1591485,Kelani Ganga,Norwood,0.78,0.0,2026-12-17 14:09:17.959,1.5,3.0,4.5
+1591512,Kelani Ganga,Norwood,0.77,0.0,2026-12-17 15:03:09.379,1.5,3.0,4.5
+1591556,Kelani Ganga,Norwood,0.77,0.0,2026-12-17 16:04:04.454,1.5,3.0,4.5
+1591606,Kelani Ganga,Norwood,0.77,0.0,2026-12-17 17:05:37.270,1.5,3.0,4.5
+1591641,Kelani Ganga,Norwood,0.78,0.0,2026-12-17 18:02:40.174,1.5,3.0,4.5
+1591676,Kelani Ganga,Norwood,0.77,0.0,2026-12-17 19:03:34.163,1.5,3.0,4.5
+1591723,Kelani Ganga,Norwood,0.78,0.0,2026-12-17 20:05:37.762,1.5,3.0,4.5

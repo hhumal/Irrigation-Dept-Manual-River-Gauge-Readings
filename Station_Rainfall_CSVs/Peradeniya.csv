@@ -7190,6 +7190,8 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1589813,Mahaweli Ganga,Peradeniya,3.3,0.0,2026-12-15 18:05:22.079,5.0,7.0,9.0
 1589853,Mahaweli Ganga,Peradeniya,3.31,0.0,2026-12-15 19:05:44.495,5.0,7.0,9.0
 1589887,Mahaweli Ganga,Peradeniya,3.33,0.0,2026-12-15 20:06:08.480,5.0,7.0,9.0
+1589910,Mahaweli Ganga,Peradeniya,3.35,0.0,2026-12-15 21:02:21.147,5.0,7.0,9.0
+1589940,Mahaweli Ganga,Peradeniya,3.36,0.0,2026-12-15 22:01:36.684,5.0,7.0,9.0
 1589974,Mahaweli Ganga,Peradeniya,3.37,0.0,2026-12-15 23:01:11.034,5.0,7.0,9.0
 1590013,Mahaweli Ganga,Peradeniya,3.36,0.0,2026-12-16 00:02:25.574,5.0,7.0,9.0
 1590040,Mahaweli Ganga,Peradeniya,3.36,0.0,2026-12-16 01:00:12.614,5.0,7.0,9.0
@@ -7225,3 +7227,13 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1591225,Mahaweli Ganga,Peradeniya,3.14,0.0,2026-12-17 08:03:45.172,5.0,7.0,9.0
 1591281,Mahaweli Ganga,Peradeniya,3.0,0.0,2026-12-17 09:06:41.016,5.0,7.0,9.0
 1591319,Mahaweli Ganga,Peradeniya,2.9,0.0,2026-12-17 10:05:02.959,5.0,7.0,9.0
+1591349,Mahaweli Ganga,Peradeniya,2.88,0.0,2026-12-17 11:03:33.015,5.0,7.0,9.0
+1591374,Mahaweli Ganga,Peradeniya,2.8,0.0,2026-12-17 12:01:22.533,5.0,7.0,9.0
+1591425,Mahaweli Ganga,Peradeniya,2.7,0.0,2026-12-17 13:02:56.028,5.0,7.0,9.0
+1591477,Mahaweli Ganga,Peradeniya,2.68,0.0,2026-12-17 14:05:31.434,5.0,7.0,9.0
+1591505,Mahaweli Ganga,Peradeniya,2.67,0.0,2026-12-17 15:02:31.315,5.0,7.0,9.0
+1591571,Mahaweli Ganga,Peradeniya,2.65,0.0,2026-12-17 16:09:39.747,5.0,7.0,9.0
+1591612,Mahaweli Ganga,Peradeniya,2.69,0.0,2026-12-17 17:13:10.500,5.0,7.0,9.0
+1591648,Mahaweli Ganga,Peradeniya,2.75,0.0,2026-12-17 18:05:23.012,5.0,7.0,9.0
+1591675,Mahaweli Ganga,Peradeniya,2.8,0.0,2026-12-17 19:03:20.190,5.0,7.0,9.0
+1591695,Mahaweli Ganga,Peradeniya,2.86,0.0,2026-12-17 20:00:44.778,5.0,7.0,9.0
