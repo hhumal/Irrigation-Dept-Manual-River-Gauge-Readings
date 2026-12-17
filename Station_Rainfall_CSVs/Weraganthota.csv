@@ -3911,6 +3911,9 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1589584,Mahaweli Ganga,Weraganthota,0.02,0.0,2026-12-15 13:00:11.475,5.0,6.0,8.0
 1589623,Mahaweli Ganga,Weraganthota,-0.14,0.0,2026-12-15 14:00:37.033,5.0,6.0,8.0
 1589668,Mahaweli Ganga,Weraganthota,-0.4,0.0,2026-12-15 15:01:22.139,5.0,6.0,8.0
+1589720,Mahaweli Ganga,Weraganthota,-0.53,0.0,2026-12-15 16:02:59.113,5.0,6.0,8.0
+1589769,Mahaweli Ganga,Weraganthota,-0.61,2.9,2026-12-15 17:05:39.533,5.0,6.0,8.0
+1589785,Mahaweli Ganga,Weraganthota,-0.62,0.0,2026-12-15 18:00:11.242,5.0,6.0,8.0
 1590247,Mahaweli Ganga,Weraganthota,-0.84,0.0,2026-12-16 06:05:34.742,5.0,6.0,8.0
 1590259,Mahaweli Ganga,Weraganthota,-0.89,0.0,2026-12-16 07:00:39.244,5.0,6.0,8.0
 1590303,Mahaweli Ganga,Weraganthota,-0.97,0.0,2026-12-16 08:01:56.178,5.0,6.0,8.0
@@ -3923,3 +3926,8 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1590618,Mahaweli Ganga,Weraganthota,-0.55,0.0,2026-12-16 16:01:09.208,5.0,6.0,8.0
 1590666,Mahaweli Ganga,Weraganthota,-0.5,0.0,2026-12-16 17:02:00.319,5.0,6.0,8.0
 1590700,Mahaweli Ganga,Weraganthota,-0.5,0.0,2026-12-16 18:00:40.970,5.0,6.0,8.0
+1591135,Mahaweli Ganga,Weraganthota,-1.05,0.0,2026-12-17 06:01:36.666,5.0,6.0,8.0
+1591172,Mahaweli Ganga,Weraganthota,-1.07,0.0,2026-12-17 07:01:15.047,5.0,6.0,8.0
+1591208,Mahaweli Ganga,Weraganthota,-1.1,0.0,2026-12-17 08:00:39.881,5.0,6.0,8.0
+1591249,Mahaweli Ganga,Weraganthota,-1.18,0.0,2026-12-17 09:00:48.461,5.0,6.0,8.0
+1591292,Mahaweli Ganga,Weraganthota,-1.31,0.0,2026-12-17 10:01:10.795,5.0,6.0,8.0
