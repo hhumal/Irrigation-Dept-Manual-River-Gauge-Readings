@@ -6943,7 +6943,7 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1592512,Yan Oya,Horowpothana,2.3,0.0,2026-12-18 17:02:13.539,6.0,7.5,10.5
 1592577,Yan Oya,Horowpothana,2.28,0.0,2026-12-18 18:05:48.602,6.0,7.5,10.5
 1592597,Yan Oya,Horowpothana,2.27,0.0,2026-12-18 19:03:25.529,6.0,7.5,10.5
-1592656,Yan Oya,Horowpothana,1.26,0.0,2026-12-18 20:08:16.422,6.0,7.5,10.5
+1592656,Yan Oya,Horowpothana,2.26,0.0,2026-12-18 20:08:16.422,6.0,7.5,10.5
 1592668,Yan Oya,Horowpothana,2.26,0.0,2026-12-18 21:01:29.769,6.0,7.5,10.5
 1592704,Yan Oya,Horowpothana,2.25,0.0,2026-12-18 22:02:10.725,6.0,7.5,10.5
 1592765,Yan Oya,Horowpothana,2.25,0.0,2026-12-18 23:26:40.356,6.0,7.5,10.5
@@ -6974,3 +6974,13 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1593948,Yan Oya,Horowpothana,2.13,0.0,2026-12-20 07:02:41.340,6.0,7.5,10.5
 1594004,Yan Oya,Horowpothana,2.14,0.0,2026-12-20 08:04:50.618,6.0,7.5,10.5
 1594023,Yan Oya,Horowpothana,2.15,0.0,2026-12-20 09:01:16.273,6.0,7.5,10.5
+1594085,Yan Oya,Horowpothana,2.16,0.0,2026-12-20 10:06:50.504,6.0,7.5,10.5
+1594136,Yan Oya,Horowpothana,2.18,0.0,2026-12-20 11:25:24.740,6.0,7.5,10.5
+1594140,Yan Oya,Horowpothana,2.19,0.0,2026-12-20 12:00:17.174,6.0,7.5,10.5
+1594203,Yan Oya,Horowpothana,2.2,0.0,2026-12-20 13:05:14.838,6.0,7.5,10.5
+1594240,Yan Oya,Horowpothana,2.2,0.0,2026-12-20 14:05:19.978,6.0,7.5,10.5
+1594271,Yan Oya,Horowpothana,2.2,0.0,2026-12-20 15:02:21.625,6.0,7.5,10.5
+1594334,Yan Oya,Horowpothana,2.21,0.0,2026-12-20 16:25:48.976,6.0,7.5,10.5
+1594371,Yan Oya,Horowpothana,2.21,0.0,2026-12-20 17:13:34.497,6.0,7.5,10.5
+1594415,Yan Oya,Horowpothana,2.22,0.0,2026-12-20 18:12:41.320,6.0,7.5,10.5
+1594451,Yan Oya,Horowpothana,2.22,0.0,2026-12-20 19:15:53.073,6.0,7.5,10.5
