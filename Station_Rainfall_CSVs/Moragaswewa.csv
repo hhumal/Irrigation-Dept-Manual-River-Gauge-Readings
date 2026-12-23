@@ -7737,6 +7737,7 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1594949,Deduru Oya,Moragaswewa,1.06,0.0,2026-12-21 09:03:02.472,4.75,6.0,7.0
 1595005,Deduru Oya,Moragaswewa,1.06,0.0,2026-12-21 10:06:56.911,4.75,6.0,7.0
 1595030,Deduru Oya,Moragaswewa,1.06,0.0,2026-12-21 11:03:33.754,4.75,6.0,7.0
+1595077,Deduru Oya,Moragaswewa,1.06,0.0,2026-12-21 12:03:10.216,4.75,6.0,7.0
 1595095,Deduru Oya,Moragaswewa,1.06,0.0,2026-12-21 13:00:54.378,4.75,6.0,7.0
 1595140,Deduru Oya,Moragaswewa,1.06,0.0,2026-12-21 14:01:23.482,4.75,6.0,7.0
 1595184,Deduru Oya,Moragaswewa,1.07,0.0,2026-12-21 15:02:13.637,4.75,6.0,7.0
@@ -7774,3 +7775,8 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1596376,Deduru Oya,Moragaswewa,1.14,0.0,2026-12-22 22:01:23.322,4.75,6.0,7.0
 1596420,Deduru Oya,Moragaswewa,1.13,0.0,2026-12-22 23:02:25.407,4.75,6.0,7.0
 1596447,Deduru Oya,Moragaswewa,1.13,0.0,2026-12-23 00:00:33.688,4.75,6.0,7.0
+1596488,Deduru Oya,Moragaswewa,1.13,0.0,2026-12-23 01:01:39.030,4.75,6.0,7.0
+1596523,Deduru Oya,Moragaswewa,1.12,0.0,2026-12-23 02:01:35.470,4.75,6.0,7.0
+1596559,Deduru Oya,Moragaswewa,1.12,0.0,2026-12-23 03:00:57.304,4.75,6.0,7.0
+1596587,Deduru Oya,Moragaswewa,1.12,0.0,2026-12-23 04:01:25.435,4.75,6.0,7.0
+1596643,Deduru Oya,Moragaswewa,1.11,0.0,2026-12-23 05:08:29.993,4.75,6.0,7.0
