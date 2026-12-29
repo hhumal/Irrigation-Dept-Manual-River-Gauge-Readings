@@ -3990,6 +3990,7 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1601399,Mee Oya,Galgamuwa,0.23,0.0,2026-12-28 09:03:57.242,4.84,5.94,8.0
 1601451,Mee Oya,Galgamuwa,0.23,0.0,2026-12-28 10:09:24.310,4.84,5.94,8.0
 1601488,Mee Oya,Galgamuwa,0.23,0.0,2026-12-28 11:08:48.236,4.84,5.94,8.0
+1601534,Mee Oya,Galgamuwa,0.22,0.0,2026-12-28 12:59:46.778,4.84,5.94,8.0
 1601603,Mee Oya,Galgamuwa,0.22,0.0,2026-12-28 14:04:38.818,4.84,5.94,8.0
 1601648,Mee Oya,Galgamuwa,0.22,0.0,2026-12-28 15:04:15.058,4.84,5.94,8.0
 1601685,Mee Oya,Galgamuwa,0.22,0.0,2026-12-28 16:05:27.976,4.84,5.94,8.0
@@ -4007,3 +4008,4 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1602570,Mee Oya,Galgamuwa,0.78,4.4,2026-12-29 15:06:48.390,4.84,5.94,8.0
 1602612,Mee Oya,Galgamuwa,0.8,0.0,2026-12-29 16:05:21.445,4.84,5.94,8.0
 1602647,Mee Oya,Galgamuwa,0.83,0.0,2026-12-29 17:08:23.490,4.84,5.94,8.0
+1602666,Mee Oya,Galgamuwa,0.84,0.0,2026-12-29 18:01:37.698,4.84,5.94,8.0
